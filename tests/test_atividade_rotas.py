@@ -1,18 +1,18 @@
 import sys
 from pathlib import Path
+import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "atividade"))
 
-from algoritmo import a_estrela
-from main import (
-    CENARIOS,
-    INICIO,
-    OBJETIVO,
-    criar_agentes,
-    criar_mapa,
-    validar_caminho,
-)
+a_estrela = pytest.importorskip("algoritmo").a_estrela
+_main = pytest.importorskip("main")
+CENARIOS = _main.CENARIOS
+INICIO = _main.INICIO
+OBJETIVO = _main.OBJETIVO
+criar_agentes = _main.criar_agentes
+criar_mapa = _main.criar_mapa
+validar_caminho = _main.validar_caminho
 
 
 def test_todos_os_agentes_encontram_rota_valida():

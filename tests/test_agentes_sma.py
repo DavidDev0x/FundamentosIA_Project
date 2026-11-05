@@ -2,9 +2,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "checkin_2"))
+sys.path.insert(0, str(ROOT))
 
-from agentes_sma import AgenteCoordenador, AgenteFiscal
+from src.dominio.agentes import AgenteCoordenador, AgenteFiscal
 
 
 def _mensagem(cruzamento, volume, risco):

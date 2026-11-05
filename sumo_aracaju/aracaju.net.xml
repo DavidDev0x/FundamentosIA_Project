@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-04T22:19:56.532426-03:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="sumo_aracaju/aracaju.nod.xml"/>
+        <edge-files value="sumo_aracaju/aracaju.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="sumo_aracaju/aracaju.net.xml"/>
+    </output>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="200.00,120.00" convBoundary="0.00,0.00,400.00,128.00" origBoundary="-200.00,-120.00,200.00,8.00" projParameter="!"/>
+
+    <edge id=":cruzamento_tancredo_joao_ouro_0" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_0_0" index="0" speed="16.67" length="11.20" shape="207.20,136.00 196.00,136.00"/>
+        <lane id=":cruzamento_tancredo_joao_ouro_0_1" index="1" speed="16.67" length="11.20" shape="207.20,132.80 196.00,132.80"/>
+        <lane id=":cruzamento_tancredo_joao_ouro_0_2" index="2" speed="16.67" length="11.20" shape="207.20,129.60 196.00,129.60"/>
+    </edge>
+    <edge id=":cruzamento_tancredo_joao_ouro_3" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_3_0" index="0" speed="7.61" length="24.65" shape="207.20,129.60 200.00,124.80 197.60,120.00 200.00,115.20 204.38,112.28"/>
+    </edge>
+    <edge id=":cruzamento_tancredo_joao_ouro_11" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_11_0" index="0" speed="7.61" length="3.39" shape="204.38,112.28 207.20,110.40"/>
+    </edge>
+    <edge id=":cruzamento_tancredo_joao_ouro_4" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_4_0" index="0" speed="6.51" length="9.03" shape="201.60,98.40 201.95,100.85 203.00,102.60 204.75,103.65 207.20,104.00"/>
+    </edge>
+    <edge id=":cruzamento_tancredo_joao_ouro_5" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_5_0" index="0" speed="12.44" length="35.80" shape="201.60,98.40 201.25,113.45 200.20,124.20 198.45,130.65 196.00,132.80"/>
+        <lane id=":cruzamento_tancredo_joao_ouro_5_1" index="1" speed="11.91" length="32.70" shape="201.60,98.40 201.25,112.05 200.20,121.80 198.45,127.65 196.00,129.60"/>
+    </edge>
+    <edge id=":cruzamento_tancredo_joao_ouro_7" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_7_0" index="0" speed="16.67" length="11.20" shape="196.00,104.00 207.20,104.00"/>
+        <lane id=":cruzamento_tancredo_joao_ouro_7_1" index="1" speed="16.67" length="11.20" shape="196.00,107.20 207.20,107.20"/>
+        <lane id=":cruzamento_tancredo_joao_ouro_7_2" index="2" speed="16.67" length="11.20" shape="196.00,110.40 207.20,110.40"/>
+    </edge>
+    <edge id=":cruzamento_tancredo_joao_ouro_10" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_10_0" index="0" speed="7.61" length="24.65" shape="196.00,110.40 203.20,115.20 205.60,120.00 203.20,124.80 198.82,127.72"/>
+    </edge>
+    <edge id=":cruzamento_tancredo_joao_ouro_12" function="internal">
+        <lane id=":cruzamento_tancredo_joao_ouro_12_0" index="0" speed="7.61" length="3.39" shape="198.82,127.72 196.00,129.60"/>
+    </edge>
+    <edge id=":joao_ouro_split_0" function="internal">
+        <lane id=":joao_ouro_split_0_0" index="0" speed="9.74" length="3.75" shape="204.80,83.70 204.82,84.81 204.92,85.57 205.19,86.29 205.69,87.28"/>
+    </edge>
+    <edge id=":joao_ouro_split_1" function="internal">
+        <lane id=":joao_ouro_split_1_0" index="0" speed="11.11" length="3.80" shape="201.60,83.70 201.60,87.50"/>
+    </edge>
+    <edge id=":tancredo_leste_0" function="internal">
+        <lane id=":tancredo_leste_0_0" index="0" speed="7.61" length="28.04" shape="400.00,110.40 407.20,115.20 409.60,120.00 407.20,124.80 400.00,129.60"/>
+    </edge>
+    <edge id=":tancredo_merge_alca_0" function="internal">
+        <lane id=":tancredo_merge_alca_0_0" index="0" speed="12.44" length="13.13" shape="213.66,98.02 216.07,100.38 218.25,102.28 220.92,103.54 224.81,104.00"/>
+    </edge>
+    <edge id=":tancredo_merge_alca_1" function="internal">
+        <lane id=":tancredo_merge_alca_1_0" index="0" speed="16.67" length="12.74" shape="212.07,104.00 224.81,104.00"/>
+        <lane id=":tancredo_merge_alca_1_1" index="1" speed="16.67" length="12.74" shape="212.07,107.20 224.81,107.20"/>
+        <lane id=":tancredo_merge_alca_1_2" index="2" speed="16.67" length="12.74" shape="212.07,110.40 224.81,110.40"/>
+    </edge>
+    <edge id=":tancredo_oeste_0" function="internal">
+        <lane id=":tancredo_oeste_0_0" index="0" speed="7.61" length="28.04" shape="0.00,129.60 -7.20,124.80 -9.60,120.00 -7.20,115.20 0.00,110.40"/>
+    </edge>
+
+    <edge id="av_tancredo_nw_in" from="tancredo_leste" to="cruzamento_tancredo_joao_ouro" priority="3" shape="400.00,128.00 200.00,128.00">
+        <lane id="av_tancredo_nw_in_0" index="0" speed="16.67" length="192.80" shape="400.00,136.00 207.20,136.00"/>
+        <lane id="av_tancredo_nw_in_1" index="1" speed="16.67" length="192.80" shape="400.00,132.80 207.20,132.80"/>
+        <lane id="av_tancredo_nw_in_2" index="2" speed="16.67" length="192.80" shape="400.00,129.60 207.20,129.60"/>
+    </edge>
+    <edge id="av_tancredo_nw_out" from="cruzamento_tancredo_joao_ouro" to="tancredo_oeste" priority="3" shape="200.00,128.00 0.00,128.00">
+        <lane id="av_tancredo_nw_out_0" index="0" speed="16.67" length="196.00" shape="196.00,136.00 0.00,136.00"/>
+        <lane id="av_tancredo_nw_out_1" index="1" speed="16.67" length="196.00" shape="196.00,132.80 0.00,132.80"/>
+        <lane id="av_tancredo_nw_out_2" index="2" speed="16.67" length="196.00" shape="196.00,129.60 0.00,129.60"/>
+    </edge>
+    <edge id="av_tancredo_se_in" from="tancredo_oeste" to="cruzamento_tancredo_joao_ouro" priority="3" shape="0.00,112.00 200.00,112.00">
+        <lane id="av_tancredo_se_in_0" index="0" speed="16.67" length="196.00" shape="0.00,104.00 196.00,104.00"/>
+        <lane id="av_tancredo_se_in_1" index="1" speed="16.67" length="196.00" shape="0.00,107.20 196.00,107.20"/>
+        <lane id="av_tancredo_se_in_2" index="2" speed="16.67" length="196.00" shape="0.00,110.40 196.00,110.40"/>
+    </edge>
+    <edge id="av_tancredo_se_mid" from="cruzamento_tancredo_joao_ouro" to="tancredo_merge_alca" priority="3" shape="200.00,112.00 240.00,112.00">
+        <lane id="av_tancredo_se_mid_0" index="0" speed="16.67" length="4.87" shape="207.20,104.00 212.07,104.00"/>
+        <lane id="av_tancredo_se_mid_1" index="1" speed="16.67" length="4.87" shape="207.20,107.20 212.07,107.20"/>
+        <lane id="av_tancredo_se_mid_2" index="2" speed="16.67" length="4.87" shape="207.20,110.40 212.07,110.40"/>
+    </edge>
+    <edge id="av_tancredo_se_out" from="tancredo_merge_alca" to="tancredo_leste" priority="3" shape="240.00,112.00 400.00,112.00">
+        <lane id="av_tancredo_se_out_0" index="0" speed="16.67" length="175.19" shape="224.81,104.00 400.00,104.00"/>
+        <lane id="av_tancredo_se_out_1" index="1" speed="16.67" length="175.19" shape="224.81,107.20 400.00,107.20"/>
+        <lane id="av_tancredo_se_out_2" index="2" speed="16.67" length="175.19" shape="224.81,110.40 400.00,110.40"/>
+    </edge>
+    <edge id="r_joao_ouro_alca" from="joao_ouro_split" to="tancredo_merge_alca" priority="2" shape="200.00,80.00 208.00,95.00 220.00,106.00 240.00,112.00">
+        <lane id="r_joao_ouro_alca_0" index="0" speed="11.11" length="13.57" shape="205.69,87.28 209.28,94.01 213.66,98.02"/>
+    </edge>
+    <edge id="r_joao_ouro_in" from="joao_ouro_split" to="cruzamento_tancredo_joao_ouro" priority="1" shape="200.00,80.00 200.00,112.00">
+        <lane id="r_joao_ouro_in_0" index="0" speed="11.11" length="10.90" shape="201.60,87.50 201.60,98.40"/>
+    </edge>
+    <edge id="r_joao_ouro_tronco" from="joao_ouro_inicio" to="joao_ouro_split" priority="2">
+        <lane id="r_joao_ouro_tronco_0" index="0" speed="11.11" length="83.70" shape="204.80,0.00 204.80,83.70"/>
+        <lane id="r_joao_ouro_tronco_1" index="1" speed="11.11" length="83.70" shape="201.60,0.00 201.60,83.70"/>
+    </edge>
+
+    <tlLogic id="cruzamento_tancredo_joao_ouro" type="static" programID="0" offset="0">
+        <phase duration="41" state="GGGgrrrGGGg"/>
+        <phase duration="4"  state="yyyyrrryyyy"/>
+        <phase duration="41" state="rrrrGGGrrrr"/>
+        <phase duration="4"  state="rrrryyyrrrr"/>
+    </tlLogic>
+
+    <junction id="cruzamento_tancredo_joao_ouro" type="traffic_light" x="200.00" y="120.00" incLanes="av_tancredo_nw_in_0 av_tancredo_nw_in_1 av_tancredo_nw_in_2 r_joao_ouro_in_0 av_tancredo_se_in_0 av_tancredo_se_in_1 av_tancredo_se_in_2" intLanes=":cruzamento_tancredo_joao_ouro_0_0 :cruzamento_tancredo_joao_ouro_0_1 :cruzamento_tancredo_joao_ouro_0_2 :cruzamento_tancredo_joao_ouro_11_0 :cruzamento_tancredo_joao_ouro_4_0 :cruzamento_tancredo_joao_ouro_5_0 :cruzamento_tancredo_joao_ouro_5_1 :cruzamento_tancredo_joao_ouro_7_0 :cruzamento_tancredo_joao_ouro_7_1 :cruzamento_tancredo_joao_ouro_7_2 :cruzamento_tancredo_joao_ouro_12_0" shape="207.20,137.60 207.20,102.40 204.98,101.96 204.20,101.40 203.64,100.62 203.31,99.62 203.20,98.40 200.00,98.40 199.56,100.62 199.00,101.40 198.22,101.96 197.22,102.29 196.00,102.40 196.00,137.60">
+        <request index="0"  response="00000000000" foes="10001100000" cont="0"/>
+        <request index="1"  response="00000000000" foes="10001100000" cont="0"/>
+        <request index="2"  response="00000000000" foes="10001100000" cont="0"/>
+        <request index="3"  response="01110000000" foes="01110000000" cont="1"/>
+        <request index="4"  response="01110000000" foes="01110000000" cont="0"/>
+        <request index="5"  response="01110000111" foes="11110000111" cont="0"/>
+        <request index="6"  response="01110000111" foes="11110000111" cont="0"/>
+        <request index="7"  response="00000000000" foes="00001111000" cont="0"/>
+        <request index="8"  response="00000000000" foes="00001111000" cont="0"/>
+        <request index="9"  response="00000000000" foes="00001111000" cont="0"/>
+        <request index="10" response="00001100111" foes="00001100111" cont="1"/>
+    </junction>
+    <junction id="joao_ouro_inicio" type="dead_end" x="200.00" y="0.00" incLanes="" intLanes="" shape="200.00,0.00 206.40,0.00"/>
+    <junction id="joao_ouro_split" type="priority" x="200.00" y="80.00" incLanes="r_joao_ouro_tronco_0 r_joao_ouro_tronco_1" intLanes=":joao_ouro_split_0_0 :joao_ouro_split_1_0" shape="200.00,87.50 203.20,87.50 203.32,86.89 203.47,86.88 203.68,87.07 203.95,87.45 204.28,88.03 207.11,86.52 206.62,85.54 206.50,85.18 206.43,84.79 206.40,84.33 206.40,83.70 200.00,83.70">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+    <junction id="tancredo_leste" type="priority" x="400.00" y="120.00" incLanes="av_tancredo_se_out_0 av_tancredo_se_out_1 av_tancredo_se_out_2" intLanes=":tancredo_leste_0_0" shape="400.00,128.00 400.00,102.40 400.00,112.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="tancredo_merge_alca" type="priority" x="240.00" y="112.00" incLanes="r_joao_ouro_alca_0 av_tancredo_se_mid_0 av_tancredo_se_mid_1 av_tancredo_se_mid_2" intLanes=":tancredo_merge_alca_0_0 :tancredo_merge_alca_1_0 :tancredo_merge_alca_1_1 :tancredo_merge_alca_1_2" shape="224.81,112.00 224.81,102.40 222.22,102.24 220.35,101.75 218.91,100.92 217.60,99.75 216.13,98.23 214.21,96.35 213.12,99.70 214.32,101.20 214.34,101.72 213.97,102.10 213.21,102.32 212.07,102.40 212.07,112.00">
+        <request index="0" response="1110" foes="1110" cont="0"/>
+        <request index="1" response="0000" foes="0001" cont="0"/>
+        <request index="2" response="0000" foes="0001" cont="0"/>
+        <request index="3" response="0000" foes="0001" cont="0"/>
+    </junction>
+    <junction id="tancredo_oeste" type="priority" x="0.00" y="120.00" incLanes="av_tancredo_nw_out_0 av_tancredo_nw_out_1 av_tancredo_nw_out_2" intLanes=":tancredo_oeste_0_0" shape="0.00,112.00 0.00,137.60 0.00,128.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+
+    <junction id=":cruzamento_tancredo_joao_ouro_11_0" type="internal" x="204.38" y="112.28" incLanes=":cruzamento_tancredo_joao_ouro_3_0 av_tancredo_se_in_0 av_tancredo_se_in_1 av_tancredo_se_in_2 r_joao_ouro_in_0" intLanes=":cruzamento_tancredo_joao_ouro_4_0 :cruzamento_tancredo_joao_ouro_7_0 :cruzamento_tancredo_joao_ouro_7_1 :cruzamento_tancredo_joao_ouro_7_2"/>
+    <junction id=":cruzamento_tancredo_joao_ouro_12_0" type="internal" x="198.82" y="127.72" incLanes=":cruzamento_tancredo_joao_ouro_10_0 av_tancredo_nw_in_0 av_tancredo_nw_in_1 av_tancredo_nw_in_2 r_joao_ouro_in_0" intLanes=":cruzamento_tancredo_joao_ouro_0_0 :cruzamento_tancredo_joao_ouro_0_1 :cruzamento_tancredo_joao_ouro_0_2 :cruzamento_tancredo_joao_ouro_5_0 :cruzamento_tancredo_joao_ouro_5_1"/>
+
+    <connection from="av_tancredo_nw_in" to="av_tancredo_nw_out" fromLane="0" toLane="0" via=":cruzamento_tancredo_joao_ouro_0_0" tl="cruzamento_tancredo_joao_ouro" linkIndex="0" dir="s" state="O"/>
+    <connection from="av_tancredo_nw_in" to="av_tancredo_nw_out" fromLane="1" toLane="1" via=":cruzamento_tancredo_joao_ouro_0_1" tl="cruzamento_tancredo_joao_ouro" linkIndex="1" dir="s" state="O"/>
+    <connection from="av_tancredo_nw_in" to="av_tancredo_nw_out" fromLane="2" toLane="2" via=":cruzamento_tancredo_joao_ouro_0_2" tl="cruzamento_tancredo_joao_ouro" linkIndex="2" dir="s" state="O"/>
+    <connection from="av_tancredo_nw_in" to="av_tancredo_se_mid" fromLane="2" toLane="2" via=":cruzamento_tancredo_joao_ouro_3_0" tl="cruzamento_tancredo_joao_ouro" linkIndex="3" dir="t" state="o"/>
+    <connection from="av_tancredo_nw_out" to="av_tancredo_se_in" fromLane="2" toLane="2" via=":tancredo_oeste_0_0" dir="t" state="M"/>
+    <connection from="av_tancredo_se_in" to="av_tancredo_se_mid" fromLane="0" toLane="0" via=":cruzamento_tancredo_joao_ouro_7_0" tl="cruzamento_tancredo_joao_ouro" linkIndex="7" dir="s" state="O"/>
+    <connection from="av_tancredo_se_in" to="av_tancredo_se_mid" fromLane="1" toLane="1" via=":cruzamento_tancredo_joao_ouro_7_1" tl="cruzamento_tancredo_joao_ouro" linkIndex="8" dir="s" state="O"/>
+    <connection from="av_tancredo_se_in" to="av_tancredo_se_mid" fromLane="2" toLane="2" via=":cruzamento_tancredo_joao_ouro_7_2" tl="cruzamento_tancredo_joao_ouro" linkIndex="9" dir="s" state="O"/>
+    <connection from="av_tancredo_se_in" to="av_tancredo_nw_out" fromLane="2" toLane="2" via=":cruzamento_tancredo_joao_ouro_10_0" tl="cruzamento_tancredo_joao_ouro" linkIndex="10" dir="t" state="o"/>
+    <connection from="av_tancredo_se_mid" to="av_tancredo_se_out" fromLane="0" toLane="0" via=":tancredo_merge_alca_1_0" dir="s" state="M"/>
+    <connection from="av_tancredo_se_mid" to="av_tancredo_se_out" fromLane="1" toLane="1" via=":tancredo_merge_alca_1_1" dir="s" state="M"/>
+    <connection from="av_tancredo_se_mid" to="av_tancredo_se_out" fromLane="2" toLane="2" via=":tancredo_merge_alca_1_2" dir="s" state="M"/>
+    <connection from="av_tancredo_se_out" to="av_tancredo_nw_in" fromLane="2" toLane="2" via=":tancredo_leste_0_0" dir="t" state="M"/>
+    <connection from="r_joao_ouro_alca" to="av_tancredo_se_out" fromLane="0" toLane="0" via=":tancredo_merge_alca_0_0" dir="s" state="m"/>
+    <connection from="r_joao_ouro_in" to="av_tancredo_se_mid" fromLane="0" toLane="0" via=":cruzamento_tancredo_joao_ouro_4_0" tl="cruzamento_tancredo_joao_ouro" linkIndex="4" dir="r" state="o"/>
+    <connection from="r_joao_ouro_in" to="av_tancredo_nw_out" fromLane="0" toLane="1" via=":cruzamento_tancredo_joao_ouro_5_0" tl="cruzamento_tancredo_joao_ouro" linkIndex="5" dir="l" state="o"/>
+    <connection from="r_joao_ouro_in" to="av_tancredo_nw_out" fromLane="0" toLane="2" via=":cruzamento_tancredo_joao_ouro_5_1" tl="cruzamento_tancredo_joao_ouro" linkIndex="6" dir="l" state="o"/>
+    <connection from="r_joao_ouro_tronco" to="r_joao_ouro_alca" fromLane="0" toLane="0" via=":joao_ouro_split_0_0" dir="R" state="M"/>
+    <connection from="r_joao_ouro_tronco" to="r_joao_ouro_in" fromLane="1" toLane="0" via=":joao_ouro_split_1_0" dir="s" state="M"/>
+
+    <connection from=":cruzamento_tancredo_joao_ouro_0" to="av_tancredo_nw_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_0" to="av_tancredo_nw_out" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_0" to="av_tancredo_nw_out" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_3" to="av_tancredo_se_mid" fromLane="0" toLane="2" via=":cruzamento_tancredo_joao_ouro_11_0" dir="t" state="m"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_11" to="av_tancredo_se_mid" fromLane="0" toLane="2" dir="t" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_4" to="av_tancredo_se_mid" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_5" to="av_tancredo_nw_out" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_5" to="av_tancredo_nw_out" fromLane="1" toLane="2" dir="l" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_7" to="av_tancredo_se_mid" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_7" to="av_tancredo_se_mid" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_7" to="av_tancredo_se_mid" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_10" to="av_tancredo_nw_out" fromLane="0" toLane="2" via=":cruzamento_tancredo_joao_ouro_12_0" dir="t" state="m"/>
+    <connection from=":cruzamento_tancredo_joao_ouro_12" to="av_tancredo_nw_out" fromLane="0" toLane="2" dir="t" state="M"/>
+    <connection from=":joao_ouro_split_0" to="r_joao_ouro_alca" fromLane="0" toLane="0" dir="R" state="M"/>
+    <connection from=":joao_ouro_split_1" to="r_joao_ouro_in" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":tancredo_leste_0" to="av_tancredo_nw_in" fromLane="0" toLane="2" dir="t" state="M"/>
+    <connection from=":tancredo_merge_alca_0" to="av_tancredo_se_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":tancredo_merge_alca_1" to="av_tancredo_se_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":tancredo_merge_alca_1" to="av_tancredo_se_out" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":tancredo_merge_alca_1" to="av_tancredo_se_out" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":tancredo_oeste_0" to="av_tancredo_se_in" fromLane="0" toLane="2" dir="t" state="M"/>
+
+</net>

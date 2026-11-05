@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <!-- Pista Sul: Av. Pres. Tancredo Neves (3 faixas, 60 km/h, Sentido Sudeste ->, y = -8.0 fixo) -->
+    <edge id="av_tancredo_se_in" from="tancredo_oeste" to="cruzamento_tancredo_joao_ouro" priority="3" numLanes="3" speed="16.67"
+          shape="-200.0,-8.0 0.0,-8.0"/>
+    <edge id="av_tancredo_se_mid" from="cruzamento_tancredo_joao_ouro" to="tancredo_merge_alca" priority="3" numLanes="3" speed="16.67"
+          shape="0.0,-8.0 40.0,-8.0"/>
+    <edge id="av_tancredo_se_out" from="tancredo_merge_alca" to="tancredo_leste" priority="3" numLanes="3" speed="16.67"
+          shape="40.0,-8.0 200.0,-8.0"/>
+
+    <!-- Pista Norte: Av. Pres. Tancredo Neves (3 faixas, 60 km/h, Sentido Noroeste <-, y = +8.0 fixo) -->
+    <edge id="av_tancredo_nw_in" from="tancredo_leste" to="cruzamento_tancredo_joao_ouro" priority="3" numLanes="3" speed="16.67"
+          shape="200.0,8.0 0.0,8.0"/>
+    <edge id="av_tancredo_nw_out" from="cruzamento_tancredo_joao_ouro" to="tancredo_oeste" priority="3" numLanes="3" speed="16.67"
+          shape="0.0,8.0 -200.0,8.0"/>
+
+    <!-- R. João Ouro: Tronco de aproximação vertical (2 faixas, 40 km/h, x = 0.0 fixo) -->
+    <edge id="r_joao_ouro_tronco" from="joao_ouro_inicio" to="joao_ouro_split" priority="2" numLanes="2" speed="11.11"
+          shape="0.0,-120.0 0.0,-40.0"/>
+
+    <!-- R. João Ouro: Faixa semaforizada que segue reta até a retenção (1 faixa, x = 0.0 fixo) -->
+    <edge id="r_joao_ouro_in" from="joao_ouro_split" to="cruzamento_tancredo_joao_ouro" priority="1" numLanes="1" speed="11.11"
+          shape="0.0,-40.0 0.0,-8.0"/>
+
+    <!-- R. João Ouro: Alça livre contornando a ilha triangular até a pista sul -->
+    <edge id="r_joao_ouro_alca" from="joao_ouro_split" to="tancredo_merge_alca" priority="2" numLanes="1" speed="11.11"
+          shape="0.0,-40.0 8.0,-25.0 20.0,-14.0 40.0,-8.0"/>
+</edges>

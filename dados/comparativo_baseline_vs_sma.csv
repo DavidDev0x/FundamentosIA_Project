@@ -1,0 +1,3 @@
+Cenario_SUMO,Fila_Media_Principal_m,Fila_Maxima_Total_m,Media_Veiculos_Parados,Espera_Media_s
+Baseline (Semaforo Fixo 25s/25s),53.6,180.0,11.0,72.1
+SMA Inteligente (Visao + TraCI),7.3,64.5,4.9,39.0

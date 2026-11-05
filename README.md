@@ -1,29 +1,87 @@
-# FundamentosIA Project
+# Plataforma SMA de Trânsito Inteligente (Aracaju)
 
-Projeto acadêmico de Fundamentos de Inteligência Artificial voltado à simulação de fiscalização e coordenação de tráfego por um Sistema Multiagentes (SMA).
+Projeto de Inteligência Artificial voltado à fiscalização virtual por Visão Computacional (OpenCV) e coordenação adaptativa de tráfego por Sistema Multiagentes (SMA), integrado e validado com o simulador microscópico **Eclipse SUMO (via TraCI)**.
 
-## Estrutura
+**Malha Viária Modelada:** Cruzamento real da **Av. Pres. Tancredo Neves x R. João Ouro** (Aracaju/SE), contendo:
+- Pistas duplicadas com 3 faixas por sentido na Av. Pres. Tancredo Neves;
+- Canteiro central físico com abertura de transposição/retorno;
+- Semáforo posicionado na abertura do canteiro;
+- Ilha triangular de canalização com alça livre de conversão à direita para a R. João Ouro (com "Dê a preferência");
+- Física com garantia de não-colisão e zero sobreposições (SAT de polígonos convexos).
 
-- `atividade/`: atividade anterior de agentes e busca.
-- `checkin_2/`: fonte de dados simulada, pré-processamento, baseline e estrutura inicial dos agentes do projeto de trânsito.
+---
 
-## Executar o Projeto (Simulador SMA e Semáforo Inteligente)
+## 🏛️ Arquitetura Limpa (`src/`)
 
-Para rodar a versão final com Grafo, Predição e Visualização, instale as dependências e rode os scripts nesta ordem:
-
-```bash
-# 1. Ative o ambiente virtual e instale as dependências
-pip install pandas numpy matplotlib
-
-# 2. Gere o tráfego simulado (Visão Computacional) com os perfis físicos e ruas de Aracaju
-python checkin_2/gerador_dados_sma.py
-
-# 3. Execute o Sistema Multiagentes Avançado (Fiscal e Coordenador intervindo no trânsito)
-python checkin_2/sma_v2_avancado.py
-
-# 4. Gere o Gráfico / Dashboard visual com o log das intervenções
-python checkin_2/visualizador_dashboard.py
+```
+├── main.py                     # CLI unificada do sistema
+├── src/
+│   ├── dominio/                # Entidades puras, regras de negócio e física
+│   │   ├── entidades.py        # Via, TAMANHOS_VEICULOS, PERFIS_VEICULOS
+│   │   ├── agentes.py          # Fiscais Locais e Coordenador Preditivo
+│   │   └── mundo_trafego.py    # Micromodelo físico, Car-Following, Colisão SAT
+│   ├── visao/                  # Visão Computacional
+│   │   └── detector_cv.py      # Câmeras OpenCV, ROI, Bounding Boxes, Anotação
+│   ├── dados/                  # Infraestrutura de dados e simulador
+│   │   ├── sumo_adapter.py     # Integração TraCI + Eclipse SUMO
+│   │   └── repositorio.py      # I/O de dados tabulares e históricos
+│   ├── aplicacao/              # Casos de uso e orquestração
+│   │   ├── simulador_service.py # Orquestrador do pipeline completo
+│   │   ├── gerador_dados.py    # Geração sintética de telemetria
+│   │   └── modelo_baseline.py  # Modelo semafórico de ciclo fixo
+│   └── apresentacao/           # Interfaces com o usuário
+│       ├── simulador_ao_vivo.py # Centro de Controle interativo (OpenCV ao vivo)
+│       └── visualizador_dashboards.py # Dashboards e comparativos (Matplotlib)
+├── sumo_aracaju/               # Malha e configurações do Eclipse SUMO
+├── dados/                      # Gráficos PNG gerados e arquivos CSV de log
+├── docs/                       # Relatórios e documentos técnicos
+└── tests/                      # 26 testes automatizados (pytest)
 ```
 
-A documentação da arquitetura dos Agentes está detalhada no arquivo `checkin_2/explicacao_arquitetura_v2.md`.
-O relatório do Check-in encontra-se em `checkin_2/Checkin_2_Relatorio.md`.
+---
+
+## 🚀 Como Executar
+
+### 1. Centro de Controle Interativo Ao Vivo (OpenCV na Tela)
+Trânsito em movimento com 0 colisões, detecção por visão computacional, bounding boxes e painel detalhado de cada agente:
+```powershell
+& ".\.venv\Scripts\python.exe" "main.py" --ao-vivo
+```
+*Controles:*
+- `[M]` Alternar entre SMA Adaptativo e Semáforo Fixo
+- `[ESPAÇO]` Pausar / Continuar
+- `[+] / [-]` Ajustar volume de tráfego (hora de pico)
+- `[R]` Reiniciar simulação
+- `[Q]` Sair
+
+### 2. Rodar o Pipeline Completo (Geração de Dashboards e Relatórios)
+Processa a câmera OpenCV, roda o SMA em rede, executa o experimento no Eclipse SUMO e gera os gráficos:
+```powershell
+& ".\.venv\Scripts\python.exe" "main.py"
+```
+
+### 3. Abrir a Janela Oficial do Eclipse SUMO (GUI)
+Acompanhar a simulação microscópica controlada pelos Agentes via TraCI:
+```powershell
+& ".\.venv\Scripts\python.exe" "main.py" --gui
+```
+Ou abrir o aplicativo SUMO diretamente:
+```powershell
+& ".\.venv\Scripts\sumo-gui.exe" ".\sumo_aracaju\aracaju.sumocfg"
+```
+
+### 4. Rodar a Bateria de Testes Automatizados
+```powershell
+& ".\.venv\Scripts\python.exe" -m pytest
+```
+
+---
+
+## 📊 Arquivos e Resultados Gerados (`dados/`)
+
+1. `visao_computacional_aracaju.png`: Frame anotado pela câmera OpenCV com ROI, bounding boxes, tamanhos em metros e alertas de risco.
+2. `dashboard_sumo_comparativo.png`: Comparativo real extraído do **SUMO via TraCI** comprovando a redução drástica de fila e tempo de espera do SMA vs Semáforo Fixo.
+3. `comparativo_baseline_vs_sma.csv` e `historico_sumo_traci.csv`: Dados tabulares da física microscópica do SUMO.
+4. `telemetria_sessao_ao_vivo.csv`: Histórico segundo a segundo gravado automaticamente da simulação ao vivo (filas em metros, ocupação, pressões P1/P2 e fases).
+5. `mensagens_agentes_ao_vivo.csv`: Registro de todas as mensagens trocadas no barramento FIPA-ACL pelos 4 agentes.
+6. `infracoes_detectadas_visao.csv`: Relatório de todas as autuações realizadas pela visão computacional (excesso de velocidade e frenagens bruscas).

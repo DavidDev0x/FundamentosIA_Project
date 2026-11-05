@@ -1,0 +1,481 @@
+passo_s,modo,fila_beira_mar_metros,fila_tancredo_metros,fila_tancredo_principal_m,fila_joao_ouro_m,fila_total_metros,veiculos_parados,tempo_espera_acumulado_s,acao_semaforo
+1,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+2,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+3,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+4,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+5,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+6,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+7,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+8,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+9,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+10,BASELINE,0.0,0.0,0.0,0.0,0.0,0,0.0,Ciclo Fixo
+11,BASELINE,0.0,6.0,0.0,6.0,6.0,1,0.0,Ciclo Fixo
+12,BASELINE,0.0,12.0,0.0,12.0,12.0,2,0.0,Ciclo Fixo
+13,BASELINE,0.0,12.0,0.0,12.0,12.0,2,1.0,Ciclo Fixo
+14,BASELINE,0.0,12.0,0.0,12.0,12.0,2,3.0,Ciclo Fixo
+15,BASELINE,0.0,12.0,0.0,12.0,12.0,2,5.0,Ciclo Fixo
+16,BASELINE,0.0,15.5,0.0,15.5,15.5,3,7.0,Ciclo Fixo
+17,BASELINE,0.0,21.5,0.0,21.5,21.5,4,9.0,Ciclo Fixo
+18,BASELINE,0.0,21.5,0.0,21.5,21.5,4,12.0,Ciclo Fixo
+19,BASELINE,0.0,21.5,0.0,21.5,21.5,4,16.0,Ciclo Fixo
+20,BASELINE,0.0,21.5,0.0,21.5,21.5,4,20.0,Ciclo Fixo
+21,BASELINE,0.0,27.5,0.0,27.5,27.5,5,24.0,Ciclo Fixo
+22,BASELINE,0.0,27.5,0.0,27.5,27.5,5,29.0,Ciclo Fixo
+23,BASELINE,0.0,33.5,0.0,33.5,33.5,6,34.0,Ciclo Fixo
+24,BASELINE,0.0,33.5,0.0,33.5,33.5,6,40.0,Ciclo Fixo
+25,BASELINE,0.0,33.5,0.0,33.5,33.5,6,46.0,Ciclo Fixo
+26,BASELINE,0.0,27.5,0.0,27.5,27.5,5,38.0,Ciclo Fixo
+27,BASELINE,3.5,24.0,3.5,24.0,27.5,5,34.0,Ciclo Fixo
+28,BASELINE,3.5,18.0,3.5,18.0,21.5,4,17.0,Ciclo Fixo
+29,BASELINE,3.5,12.0,3.5,12.0,15.5,3,9.0,Ciclo Fixo
+30,BASELINE,14.0,6.0,14.0,6.0,20.0,3,4.0,Ciclo Fixo
+31,BASELINE,20.0,0.0,20.0,0.0,20.0,3,6.0,Ciclo Fixo
+32,BASELINE,26.0,0.0,26.0,0.0,26.0,4,9.0,Ciclo Fixo
+33,BASELINE,41.5,0.0,41.5,0.0,41.5,7,13.0,Ciclo Fixo
+34,BASELINE,45.0,0.0,45.0,0.0,45.0,8,20.0,Ciclo Fixo
+35,BASELINE,51.0,0.0,51.0,0.0,51.0,9,29.0,Ciclo Fixo
+36,BASELINE,76.5,0.0,76.5,0.0,76.5,12,38.0,Ciclo Fixo
+37,BASELINE,82.5,0.0,82.5,0.0,82.5,13,48.0,Ciclo Fixo
+38,BASELINE,86.0,0.0,86.0,0.0,86.0,14,61.0,Ciclo Fixo
+39,BASELINE,95.5,0.0,95.5,0.0,95.5,16,74.0,Ciclo Fixo
+40,BASELINE,101.5,0.0,101.5,0.0,101.5,17,90.0,Ciclo Fixo
+41,BASELINE,101.5,0.0,101.5,0.0,101.5,17,106.0,Ciclo Fixo
+42,BASELINE,111.0,0.0,111.0,0.0,111.0,19,122.0,Ciclo Fixo
+43,BASELINE,117.0,0.0,117.0,0.0,117.0,20,140.0,Ciclo Fixo
+44,BASELINE,117.0,0.0,117.0,0.0,117.0,20,160.0,Ciclo Fixo
+45,BASELINE,123.0,0.0,123.0,0.0,123.0,21,180.0,Ciclo Fixo
+46,BASELINE,129.0,0.0,129.0,0.0,129.0,22,200.0,Ciclo Fixo
+47,BASELINE,136.0,0.0,136.0,0.0,136.0,24,222.0,Ciclo Fixo
+48,BASELINE,152.5,0.0,152.5,0.0,152.5,26,244.0,Ciclo Fixo
+49,BASELINE,158.5,0.0,158.5,0.0,158.5,27,268.0,Ciclo Fixo
+50,BASELINE,178.0,0.0,178.0,0.0,178.0,29,295.0,Ciclo Fixo
+51,BASELINE,156.5,0.0,156.5,0.0,156.5,25,205.0,Ciclo Fixo
+52,BASELINE,121.0,0.0,121.0,0.0,121.0,19,128.0,Ciclo Fixo
+53,BASELINE,118.5,0.0,118.5,0.0,118.5,19,74.0,Ciclo Fixo
+54,BASELINE,97.0,0.0,97.0,0.0,97.0,15,47.0,Ciclo Fixo
+55,BASELINE,86.0,6.0,86.0,6.0,92.0,15,32.0,Ciclo Fixo
+56,BASELINE,60.0,6.0,60.0,6.0,66.0,11,19.0,Ciclo Fixo
+57,BASELINE,37.0,12.0,37.0,12.0,49.0,9,9.0,Ciclo Fixo
+58,BASELINE,21.5,12.0,21.5,12.0,33.5,6,5.0,Ciclo Fixo
+59,BASELINE,24.0,21.5,24.0,21.5,45.5,8,5.0,Ciclo Fixo
+60,BASELINE,18.0,21.5,18.0,21.5,39.5,7,8.0,Ciclo Fixo
+61,BASELINE,12.0,21.5,12.0,21.5,33.5,6,12.0,Ciclo Fixo
+62,BASELINE,0.0,21.5,0.0,21.5,21.5,4,16.0,Ciclo Fixo
+63,BASELINE,0.0,21.5,0.0,21.5,21.5,4,20.0,Ciclo Fixo
+64,BASELINE,0.0,21.5,0.0,21.5,21.5,4,24.0,Ciclo Fixo
+65,BASELINE,0.0,33.5,0.0,33.5,33.5,6,28.0,Ciclo Fixo
+66,BASELINE,0.0,33.5,0.0,33.5,33.5,6,33.0,Ciclo Fixo
+67,BASELINE,0.0,33.5,0.0,33.5,33.5,6,39.0,Ciclo Fixo
+68,BASELINE,0.0,33.5,0.0,33.5,33.5,6,45.0,Ciclo Fixo
+69,BASELINE,0.0,33.5,0.0,33.5,33.5,6,51.0,Ciclo Fixo
+70,BASELINE,0.0,33.5,0.0,33.5,33.5,6,57.0,Ciclo Fixo
+71,BASELINE,0.0,33.5,0.0,33.5,33.5,6,63.0,Ciclo Fixo
+72,BASELINE,0.0,33.5,0.0,33.5,33.5,6,69.0,Ciclo Fixo
+73,BASELINE,0.0,33.5,0.0,33.5,33.5,6,75.0,Ciclo Fixo
+74,BASELINE,0.0,33.5,0.0,33.5,33.5,6,81.0,Ciclo Fixo
+75,BASELINE,0.0,33.5,0.0,33.5,33.5,6,87.0,Ciclo Fixo
+76,BASELINE,0.0,27.5,0.0,27.5,27.5,5,75.0,Ciclo Fixo
+77,BASELINE,0.0,24.0,0.0,24.0,24.0,4,62.0,Ciclo Fixo
+78,BASELINE,6.0,12.0,6.0,12.0,18.0,3,31.0,Ciclo Fixo
+79,BASELINE,12.0,12.0,12.0,12.0,24.0,4,15.0,Ciclo Fixo
+80,BASELINE,25.5,6.0,25.5,6.0,31.5,4,4.0,Ciclo Fixo
+81,BASELINE,35.0,0.0,35.0,0.0,35.0,5,8.0,Ciclo Fixo
+82,BASELINE,44.5,0.0,44.5,0.0,44.5,7,13.0,Ciclo Fixo
+83,BASELINE,50.5,0.0,50.5,0.0,50.5,8,19.0,Ciclo Fixo
+84,BASELINE,56.5,0.0,56.5,0.0,56.5,9,26.0,Ciclo Fixo
+85,BASELINE,62.5,0.0,62.5,0.0,62.5,10,34.0,Ciclo Fixo
+86,BASELINE,62.5,0.0,62.5,0.0,62.5,10,43.0,Ciclo Fixo
+87,BASELINE,69.5,0.0,69.5,0.0,69.5,12,53.0,Ciclo Fixo
+88,BASELINE,92.0,0.0,92.0,0.0,92.0,15,64.0,Ciclo Fixo
+89,BASELINE,92.0,0.0,92.0,0.0,92.0,15,78.0,Ciclo Fixo
+90,BASELINE,104.0,0.0,104.0,0.0,104.0,17,92.0,Ciclo Fixo
+91,BASELINE,121.0,0.0,121.0,0.0,121.0,19,107.0,Ciclo Fixo
+92,BASELINE,121.0,0.0,121.0,0.0,121.0,19,124.0,Ciclo Fixo
+93,BASELINE,133.0,0.0,133.0,0.0,133.0,21,143.0,Ciclo Fixo
+94,BASELINE,133.0,0.0,133.0,0.0,133.0,21,162.0,Ciclo Fixo
+95,BASELINE,129.0,0.0,129.0,0.0,129.0,22,182.0,Ciclo Fixo
+96,BASELINE,146.0,0.0,146.0,0.0,146.0,24,203.0,Ciclo Fixo
+97,BASELINE,146.0,0.0,146.0,0.0,146.0,24,225.0,Ciclo Fixo
+98,BASELINE,158.0,0.0,158.0,0.0,158.0,26,248.0,Ciclo Fixo
+99,BASELINE,170.0,0.0,170.0,0.0,170.0,28,274.0,Ciclo Fixo
+100,BASELINE,170.0,0.0,170.0,0.0,170.0,28,300.0,Ciclo Fixo
+101,BASELINE,154.5,6.0,154.5,6.0,160.5,26,204.0,Ciclo Fixo
+102,BASELINE,117.0,6.0,117.0,6.0,123.0,21,129.0,Ciclo Fixo
+103,BASELINE,113.5,12.0,113.5,12.0,125.5,21,71.0,Ciclo Fixo
+104,BASELINE,81.5,12.0,81.5,12.0,93.5,16,44.0,Ciclo Fixo
+105,BASELINE,66.0,12.0,66.0,12.0,78.0,13,26.0,Ciclo Fixo
+106,BASELINE,54.0,12.0,54.0,12.0,66.0,11,16.0,Ciclo Fixo
+107,BASELINE,32.5,12.0,32.5,12.0,44.5,7,12.0,Ciclo Fixo
+108,BASELINE,13.0,18.0,13.0,18.0,31.0,6,12.0,Ciclo Fixo
+109,BASELINE,15.5,24.0,15.5,24.0,39.5,7,15.0,Ciclo Fixo
+110,BASELINE,12.0,24.0,12.0,24.0,36.0,6,19.0,Ciclo Fixo
+111,BASELINE,0.0,24.0,0.0,24.0,24.0,4,23.0,Ciclo Fixo
+112,BASELINE,0.0,30.0,0.0,30.0,30.0,5,27.0,Ciclo Fixo
+113,BASELINE,0.0,30.0,0.0,30.0,30.0,5,32.0,Ciclo Fixo
+114,BASELINE,0.0,30.0,0.0,30.0,30.0,5,37.0,Ciclo Fixo
+115,BASELINE,0.0,30.0,0.0,30.0,30.0,5,42.0,Ciclo Fixo
+116,BASELINE,0.0,30.0,0.0,30.0,30.0,5,47.0,Ciclo Fixo
+117,BASELINE,0.0,30.0,0.0,30.0,30.0,5,52.0,Ciclo Fixo
+118,BASELINE,0.0,30.0,0.0,30.0,30.0,5,57.0,Ciclo Fixo
+119,BASELINE,0.0,30.0,0.0,30.0,30.0,5,62.0,Ciclo Fixo
+120,BASELINE,0.0,30.0,0.0,30.0,30.0,5,67.0,Ciclo Fixo
+121,BASELINE,0.0,30.0,0.0,30.0,30.0,5,72.0,Ciclo Fixo
+122,BASELINE,0.0,30.0,0.0,30.0,30.0,5,77.0,Ciclo Fixo
+123,BASELINE,0.0,30.0,0.0,30.0,30.0,5,82.0,Ciclo Fixo
+124,BASELINE,0.0,30.0,0.0,30.0,30.0,5,87.0,Ciclo Fixo
+125,BASELINE,0.0,30.0,0.0,30.0,30.0,5,92.0,Ciclo Fixo
+126,BASELINE,0.0,24.0,0.0,24.0,24.0,4,72.0,Ciclo Fixo
+127,BASELINE,0.0,24.0,0.0,24.0,24.0,4,58.0,Ciclo Fixo
+128,BASELINE,6.0,15.5,6.0,15.5,21.5,4,37.0,Ciclo Fixo
+129,BASELINE,21.5,12.0,21.5,12.0,33.5,6,17.0,Ciclo Fixo
+130,BASELINE,41.5,6.0,41.5,6.0,47.5,8,3.0,Ciclo Fixo
+131,BASELINE,41.5,0.0,41.5,0.0,41.5,7,8.0,Ciclo Fixo
+132,BASELINE,51.0,0.0,51.0,0.0,51.0,9,15.0,Ciclo Fixo
+133,BASELINE,57.0,0.0,57.0,0.0,57.0,10,23.0,Ciclo Fixo
+134,BASELINE,57.0,0.0,57.0,0.0,57.0,10,32.0,Ciclo Fixo
+135,BASELINE,57.0,0.0,57.0,0.0,57.0,10,42.0,Ciclo Fixo
+136,BASELINE,69.0,0.0,69.0,0.0,69.0,12,52.0,Ciclo Fixo
+137,BASELINE,82.5,0.0,82.5,0.0,82.5,13,63.0,Ciclo Fixo
+138,BASELINE,101.5,0.0,101.5,0.0,101.5,17,76.0,Ciclo Fixo
+139,BASELINE,101.5,0.0,101.5,0.0,101.5,17,91.0,Ciclo Fixo
+140,BASELINE,107.5,0.0,107.5,0.0,107.5,18,107.0,Ciclo Fixo
+141,BASELINE,107.5,0.0,107.5,0.0,107.5,18,124.0,Ciclo Fixo
+142,BASELINE,111.0,0.0,111.0,0.0,111.0,19,141.0,Ciclo Fixo
+143,BASELINE,117.0,0.0,117.0,0.0,117.0,20,160.0,Ciclo Fixo
+144,BASELINE,129.0,0.0,129.0,0.0,129.0,22,180.0,Ciclo Fixo
+145,BASELINE,138.5,0.0,138.5,0.0,138.5,24,201.0,Ciclo Fixo
+146,BASELINE,149.0,0.0,149.0,0.0,149.0,25,222.0,Ciclo Fixo
+147,BASELINE,152.5,0.0,152.5,0.0,152.5,26,247.0,Ciclo Fixo
+148,BASELINE,158.5,0.0,158.5,0.0,158.5,27,273.0,Ciclo Fixo
+149,BASELINE,164.5,0.0,164.5,0.0,164.5,28,299.0,Ciclo Fixo
+150,BASELINE,180.0,0.0,180.0,0.0,180.0,31,326.0,Ciclo Fixo
+151,BASELINE,162.5,0.0,162.5,0.0,162.5,26,227.0,Ciclo Fixo
+152,BASELINE,160.0,0.0,160.0,0.0,160.0,26,157.0,Ciclo Fixo
+153,BASELINE,134.0,0.0,134.0,0.0,134.0,22,102.0,Ciclo Fixo
+154,BASELINE,111.5,0.0,111.5,0.0,111.5,17,57.0,Ciclo Fixo
+155,BASELINE,96.0,0.0,96.0,0.0,96.0,14,32.0,Ciclo Fixo
+156,BASELINE,64.5,12.0,64.5,12.0,76.5,12,12.0,Ciclo Fixo
+157,BASELINE,67.0,12.0,67.0,12.0,79.0,12,6.0,Ciclo Fixo
+158,BASELINE,44.5,15.5,44.5,15.5,60.0,10,7.0,Ciclo Fixo
+159,BASELINE,25.0,15.5,25.0,15.5,40.5,8,8.0,Ciclo Fixo
+160,BASELINE,18.0,15.5,18.0,15.5,33.5,6,9.0,Ciclo Fixo
+161,BASELINE,15.5,15.5,15.5,15.5,31.0,6,12.0,Ciclo Fixo
+162,BASELINE,15.5,15.5,15.5,15.5,31.0,6,15.0,Ciclo Fixo
+163,BASELINE,3.5,21.5,3.5,21.5,25.0,5,18.0,Ciclo Fixo
+164,BASELINE,0.0,27.5,0.0,27.5,27.5,5,22.0,Ciclo Fixo
+165,BASELINE,0.0,27.5,0.0,27.5,27.5,5,26.0,Ciclo Fixo
+166,BASELINE,0.0,27.5,0.0,27.5,27.5,5,31.0,Ciclo Fixo
+167,BASELINE,0.0,33.5,0.0,33.5,33.5,6,36.0,Ciclo Fixo
+168,BASELINE,0.0,33.5,0.0,33.5,33.5,6,42.0,Ciclo Fixo
+169,BASELINE,0.0,33.5,0.0,33.5,33.5,6,48.0,Ciclo Fixo
+170,BASELINE,0.0,33.5,0.0,33.5,33.5,6,54.0,Ciclo Fixo
+171,BASELINE,0.0,33.5,0.0,33.5,33.5,6,60.0,Ciclo Fixo
+172,BASELINE,0.0,33.5,0.0,33.5,33.5,6,66.0,Ciclo Fixo
+173,BASELINE,0.0,33.5,0.0,33.5,33.5,6,72.0,Ciclo Fixo
+174,BASELINE,0.0,33.5,0.0,33.5,33.5,6,78.0,Ciclo Fixo
+175,BASELINE,0.0,33.5,0.0,33.5,33.5,6,84.0,Ciclo Fixo
+176,BASELINE,0.0,27.5,0.0,27.5,27.5,5,70.0,Ciclo Fixo
+177,BASELINE,6.0,27.5,6.0,27.5,33.5,6,58.0,Ciclo Fixo
+178,BASELINE,6.0,24.0,6.0,24.0,30.0,5,50.0,Ciclo Fixo
+179,BASELINE,12.0,12.0,12.0,12.0,24.0,4,31.0,Ciclo Fixo
+180,BASELINE,38.5,12.0,38.5,12.0,50.5,8,17.0,Ciclo Fixo
+181,BASELINE,50.5,6.0,50.5,6.0,56.5,9,10.0,Ciclo Fixo
+182,BASELINE,44.5,6.0,44.5,6.0,50.5,8,17.0,Ciclo Fixo
+183,BASELINE,56.5,0.0,56.5,0.0,56.5,9,24.0,Ciclo Fixo
+184,BASELINE,56.5,0.0,56.5,0.0,56.5,9,33.0,Ciclo Fixo
+185,BASELINE,66.0,0.0,66.0,0.0,66.0,11,42.0,Ciclo Fixo
+186,BASELINE,78.0,0.0,78.0,0.0,78.0,13,52.0,Ciclo Fixo
+187,BASELINE,78.0,0.0,78.0,0.0,78.0,13,64.0,Ciclo Fixo
+188,BASELINE,98.0,0.0,98.0,0.0,98.0,16,77.0,Ciclo Fixo
+189,BASELINE,107.5,0.0,107.5,0.0,107.5,18,92.0,Ciclo Fixo
+190,BASELINE,121.0,0.0,121.0,0.0,121.0,19,109.0,Ciclo Fixo
+191,BASELINE,127.0,0.0,127.0,0.0,127.0,20,128.0,Ciclo Fixo
+192,BASELINE,133.0,0.0,133.0,0.0,133.0,21,147.0,Ciclo Fixo
+193,BASELINE,146.0,0.0,146.0,0.0,146.0,24,168.0,Ciclo Fixo
+194,BASELINE,152.0,0.0,152.0,0.0,152.0,25,190.0,Ciclo Fixo
+195,BASELINE,152.0,0.0,152.0,0.0,152.0,25,215.0,Ciclo Fixo
+196,BASELINE,152.0,0.0,152.0,0.0,152.0,25,240.0,Ciclo Fixo
+197,BASELINE,155.5,0.0,155.5,0.0,155.5,26,265.0,Ciclo Fixo
+198,BASELINE,167.5,0.0,167.5,0.0,167.5,28,291.0,Ciclo Fixo
+199,BASELINE,167.5,0.0,167.5,0.0,167.5,28,319.0,Ciclo Fixo
+200,BASELINE,173.5,0.0,173.5,0.0,173.5,29,347.0,Ciclo Fixo
+201,BASELINE,161.5,0.0,161.5,0.0,161.5,27,247.0,Ciclo Fixo
+202,BASELINE,148.0,0.0,148.0,0.0,148.0,26,166.0,Ciclo Fixo
+203,BASELINE,136.0,6.0,136.0,6.0,142.0,25,108.0,Ciclo Fixo
+204,BASELINE,104.0,6.0,104.0,6.0,110.0,20,63.0,Ciclo Fixo
+205,BASELINE,98.5,6.0,98.5,6.0,104.5,17,31.0,Ciclo Fixo
+206,BASELINE,81.5,6.0,81.5,6.0,87.5,15,18.0,Ciclo Fixo
+207,BASELINE,72.0,6.0,72.0,6.0,78.0,13,11.0,Ciclo Fixo
+208,BASELINE,44.5,6.0,44.5,6.0,50.5,8,8.0,Ciclo Fixo
+209,BASELINE,35.5,6.0,35.5,6.0,41.5,7,9.0,Ciclo Fixo
+210,BASELINE,26.0,18.0,26.0,18.0,44.0,7,10.0,Ciclo Fixo
+211,BASELINE,26.0,21.5,26.0,21.5,47.5,8,12.0,Ciclo Fixo
+212,BASELINE,14.0,21.5,14.0,21.5,35.5,6,16.0,Ciclo Fixo
+213,BASELINE,3.5,21.5,3.5,21.5,25.0,5,20.0,Ciclo Fixo
+214,BASELINE,0.0,27.5,0.0,27.5,27.5,5,24.0,Ciclo Fixo
+215,BASELINE,0.0,27.5,0.0,27.5,27.5,5,28.0,Ciclo Fixo
+216,BASELINE,0.0,27.5,0.0,27.5,27.5,5,33.0,Ciclo Fixo
+217,BASELINE,0.0,27.5,0.0,27.5,27.5,5,38.0,Ciclo Fixo
+218,BASELINE,0.0,27.5,0.0,27.5,27.5,5,43.0,Ciclo Fixo
+219,BASELINE,0.0,33.5,0.0,33.5,33.5,6,48.0,Ciclo Fixo
+220,BASELINE,0.0,33.5,0.0,33.5,33.5,6,53.0,Ciclo Fixo
+221,BASELINE,0.0,33.5,0.0,33.5,33.5,6,59.0,Ciclo Fixo
+222,BASELINE,0.0,33.5,0.0,33.5,33.5,6,65.0,Ciclo Fixo
+223,BASELINE,0.0,33.5,0.0,33.5,33.5,6,71.0,Ciclo Fixo
+224,BASELINE,0.0,33.5,0.0,33.5,33.5,6,77.0,Ciclo Fixo
+225,BASELINE,0.0,33.5,0.0,33.5,33.5,6,83.0,Ciclo Fixo
+226,BASELINE,3.5,27.5,3.5,27.5,31.0,6,72.0,Ciclo Fixo
+227,BASELINE,3.5,21.5,3.5,21.5,25.0,5,38.0,Ciclo Fixo
+228,BASELINE,19.0,12.0,19.0,12.0,31.0,6,17.0,Ciclo Fixo
+229,BASELINE,33.0,0.0,33.0,0.0,33.0,6,9.0,Ciclo Fixo
+230,BASELINE,39.0,0.0,39.0,0.0,39.0,7,15.0,Ciclo Fixo
+231,BASELINE,45.0,0.0,45.0,0.0,45.0,8,21.0,Ciclo Fixo
+232,BASELINE,54.5,0.0,54.5,0.0,54.5,10,29.0,Ciclo Fixo
+233,BASELINE,68.0,0.0,68.0,0.0,68.0,11,38.0,Ciclo Fixo
+234,BASELINE,74.0,0.0,74.0,0.0,74.0,12,48.0,Ciclo Fixo
+235,BASELINE,80.0,0.0,80.0,0.0,80.0,13,59.0,Ciclo Fixo
+236,BASELINE,87.0,0.0,87.0,0.0,87.0,15,71.0,Ciclo Fixo
+237,BASELINE,99.0,0.0,99.0,0.0,99.0,17,84.0,Ciclo Fixo
+238,BASELINE,105.0,0.0,105.0,0.0,105.0,18,100.0,Ciclo Fixo
+239,BASELINE,105.0,0.0,105.0,0.0,105.0,18,117.0,Ciclo Fixo
+240,BASELINE,111.0,0.0,111.0,0.0,111.0,19,134.0,Ciclo Fixo
+1,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+2,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+3,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+4,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+5,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+6,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+7,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+8,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+9,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+10,SMA,0.0,0.0,0.0,0.0,0.0,0,0.0,Priorizou Av. Tancredo Neves
+11,SMA,0.0,6.0,0.0,6.0,6.0,1,0.0,Priorizou Av. Tancredo Neves
+12,SMA,0.0,12.0,0.0,12.0,12.0,2,0.0,Priorizou Av. Tancredo Neves
+13,SMA,0.0,12.0,0.0,12.0,12.0,2,1.0,Priorizou Av. Tancredo Neves
+14,SMA,0.0,12.0,0.0,12.0,12.0,2,3.0,Priorizou Av. Tancredo Neves
+15,SMA,0.0,12.0,0.0,12.0,12.0,2,5.0,Priorizou Av. Tancredo Neves
+16,SMA,0.0,15.5,0.0,15.5,15.5,3,7.0,Priorizou Av. Tancredo Neves
+17,SMA,0.0,21.5,0.0,21.5,21.5,4,9.0,Priorizou Av. Tancredo Neves
+18,SMA,0.0,21.5,0.0,21.5,21.5,4,12.0,Priorizou Av. Tancredo Neves
+19,SMA,0.0,21.5,0.0,21.5,21.5,4,16.0,Priorizou Av. Tancredo Neves
+20,SMA,0.0,21.5,0.0,21.5,21.5,4,20.0,Priorizou Av. Tancredo Neves
+21,SMA,0.0,27.5,0.0,27.5,27.5,5,24.0,Priorizou Av. Tancredo Neves
+22,SMA,0.0,27.5,0.0,27.5,27.5,5,29.0,Priorizou Av. Tancredo Neves
+23,SMA,0.0,33.5,0.0,33.5,33.5,6,34.0,Abriu R. Joao Ouro (Alivio)
+24,SMA,0.0,27.5,0.0,27.5,27.5,5,28.0,Escoando R. Joao Ouro
+25,SMA,0.0,24.0,0.0,24.0,24.0,4,25.0,Escoando R. Joao Ouro
+26,SMA,9.5,12.0,9.5,12.0,21.5,4,12.0,Escoando R. Joao Ouro
+27,SMA,15.5,12.0,15.5,12.0,27.5,5,6.0,Escoando R. Joao Ouro
+28,SMA,19.0,6.0,19.0,6.0,25.0,5,5.0,Escoando R. Joao Ouro
+29,SMA,19.0,0.0,19.0,0.0,19.0,4,9.0,Escoando R. Joao Ouro
+30,SMA,29.5,0.0,29.5,0.0,29.5,5,14.0,Escoando R. Joao Ouro
+31,SMA,35.5,0.0,35.5,0.0,35.5,6,19.0,Retornou Verde p/ Av. Tancredo
+32,SMA,32.0,6.0,32.0,6.0,38.0,6,3.0,Priorizou Av. Tancredo Neves
+33,SMA,23.5,12.0,23.5,12.0,35.5,6,0.0,Priorizou Av. Tancredo Neves
+34,SMA,20.0,15.5,20.0,15.5,35.5,6,0.0,Priorizou Av. Tancredo Neves
+35,SMA,9.5,15.5,9.5,15.5,25.0,5,1.0,Priorizou Av. Tancredo Neves
+36,SMA,6.0,21.5,6.0,21.5,27.5,5,3.0,Priorizou Av. Tancredo Neves
+37,SMA,0.0,21.5,0.0,21.5,21.5,4,6.0,Priorizou Av. Tancredo Neves
+38,SMA,0.0,21.5,0.0,21.5,21.5,4,9.0,Priorizou Av. Tancredo Neves
+39,SMA,0.0,27.5,0.0,27.5,27.5,5,13.0,Priorizou Av. Tancredo Neves
+40,SMA,0.0,27.5,0.0,27.5,27.5,5,18.0,Priorizou Av. Tancredo Neves
+41,SMA,0.0,27.5,0.0,27.5,27.5,5,23.0,Priorizou Av. Tancredo Neves
+42,SMA,0.0,27.5,0.0,27.5,27.5,5,28.0,Priorizou Av. Tancredo Neves
+43,SMA,0.0,31.0,0.0,31.0,31.0,6,34.0,Priorizou Av. Tancredo Neves
+44,SMA,0.0,31.0,0.0,31.0,31.0,6,40.0,Priorizou Av. Tancredo Neves
+45,SMA,0.0,31.0,0.0,31.0,31.0,6,46.0,Priorizou Av. Tancredo Neves
+46,SMA,0.0,31.0,0.0,31.0,31.0,6,52.0,Abriu R. Joao Ouro (Alivio)
+47,SMA,6.0,27.5,6.0,27.5,33.5,6,46.0,Escoando R. Joao Ouro
+48,SMA,6.0,15.5,6.0,15.5,21.5,4,29.0,Escoando R. Joao Ouro
+49,SMA,15.5,9.5,15.5,9.5,25.0,5,14.0,Escoando R. Joao Ouro
+50,SMA,26.0,0.0,26.0,0.0,26.0,4,6.0,Escoando R. Joao Ouro
+51,SMA,26.0,0.0,26.0,0.0,26.0,4,9.0,Escoando R. Joao Ouro
+52,SMA,55.0,0.0,55.0,0.0,55.0,8,13.0,Escoando R. Joao Ouro
+53,SMA,64.5,0.0,64.5,0.0,64.5,10,19.0,Escoando R. Joao Ouro
+54,SMA,64.5,0.0,64.5,0.0,64.5,10,27.0,Retornou Verde p/ Av. Tancredo
+55,SMA,41.0,0.0,41.0,0.0,41.0,6,6.0,Priorizou Av. Tancredo Neves
+56,SMA,37.5,6.0,37.5,6.0,43.5,6,0.0,Priorizou Av. Tancredo Neves
+57,SMA,12.0,18.0,12.0,18.0,30.0,5,2.0,Priorizou Av. Tancredo Neves
+58,SMA,6.0,24.0,6.0,24.0,30.0,5,3.0,Priorizou Av. Tancredo Neves
+59,SMA,0.0,27.5,0.0,27.5,27.5,5,5.0,Priorizou Av. Tancredo Neves
+60,SMA,0.0,27.5,0.0,27.5,27.5,5,10.0,Priorizou Av. Tancredo Neves
+61,SMA,0.0,27.5,0.0,27.5,27.5,5,15.0,Priorizou Av. Tancredo Neves
+62,SMA,0.0,27.5,0.0,27.5,27.5,5,20.0,Priorizou Av. Tancredo Neves
+63,SMA,0.0,27.5,0.0,27.5,27.5,5,25.0,Priorizou Av. Tancredo Neves
+64,SMA,0.0,27.5,0.0,27.5,27.5,5,30.0,Priorizou Av. Tancredo Neves
+65,SMA,0.0,33.5,0.0,33.5,33.5,6,35.0,Priorizou Av. Tancredo Neves
+66,SMA,0.0,33.5,0.0,33.5,33.5,6,41.0,Priorizou Av. Tancredo Neves
+67,SMA,0.0,33.5,0.0,33.5,33.5,6,47.0,Priorizou Av. Tancredo Neves
+68,SMA,0.0,33.5,0.0,33.5,33.5,6,53.0,Priorizou Av. Tancredo Neves
+69,SMA,0.0,33.5,0.0,33.5,33.5,6,59.0,Abriu R. Joao Ouro (Alivio)
+70,SMA,0.0,27.5,0.0,27.5,27.5,5,53.0,Escoando R. Joao Ouro
+71,SMA,0.0,27.5,0.0,27.5,27.5,5,46.0,Escoando R. Joao Ouro
+72,SMA,9.5,24.0,9.5,24.0,33.5,6,44.0,Escoando R. Joao Ouro
+73,SMA,9.5,12.0,9.5,12.0,21.5,4,32.0,Escoando R. Joao Ouro
+74,SMA,9.5,6.0,9.5,6.0,15.5,3,20.0,Escoando R. Joao Ouro
+75,SMA,15.5,0.0,15.5,0.0,15.5,3,8.0,Escoando R. Joao Ouro
+76,SMA,21.5,0.0,21.5,0.0,21.5,4,12.0,Escoando R. Joao Ouro
+77,SMA,34.5,0.0,34.5,0.0,34.5,7,16.0,Retornou Verde p/ Av. Tancredo
+78,SMA,21.5,6.0,21.5,6.0,27.5,5,0.0,Priorizou Av. Tancredo Neves
+79,SMA,18.0,12.0,18.0,12.0,30.0,5,1.0,Priorizou Av. Tancredo Neves
+80,SMA,0.0,18.0,0.0,18.0,18.0,3,1.0,Priorizou Av. Tancredo Neves
+81,SMA,0.0,24.0,0.0,24.0,24.0,4,3.0,Priorizou Av. Tancredo Neves
+82,SMA,0.0,24.0,0.0,24.0,24.0,4,6.0,Priorizou Av. Tancredo Neves
+83,SMA,0.0,24.0,0.0,24.0,24.0,4,9.0,Priorizou Av. Tancredo Neves
+84,SMA,0.0,24.0,0.0,24.0,24.0,4,13.0,Priorizou Av. Tancredo Neves
+85,SMA,0.0,30.0,0.0,30.0,30.0,5,17.0,Priorizou Av. Tancredo Neves
+86,SMA,0.0,30.0,0.0,30.0,30.0,5,21.0,Priorizou Av. Tancredo Neves
+87,SMA,0.0,30.0,0.0,30.0,30.0,5,26.0,Priorizou Av. Tancredo Neves
+88,SMA,0.0,30.0,0.0,30.0,30.0,5,31.0,Priorizou Av. Tancredo Neves
+89,SMA,0.0,30.0,0.0,30.0,30.0,5,36.0,Priorizou Av. Tancredo Neves
+90,SMA,0.0,30.0,0.0,30.0,30.0,5,41.0,Priorizou Av. Tancredo Neves
+91,SMA,0.0,30.0,0.0,30.0,30.0,5,46.0,Priorizou Av. Tancredo Neves
+92,SMA,0.0,30.0,0.0,30.0,30.0,5,51.0,Priorizou Av. Tancredo Neves
+93,SMA,0.0,30.0,0.0,30.0,30.0,5,56.0,Priorizou Av. Tancredo Neves
+94,SMA,0.0,30.0,0.0,30.0,30.0,5,61.0,Priorizou Av. Tancredo Neves
+95,SMA,0.0,30.0,0.0,30.0,30.0,5,66.0,Priorizou Av. Tancredo Neves
+96,SMA,0.0,30.0,0.0,30.0,30.0,5,71.0,Priorizou Av. Tancredo Neves
+97,SMA,0.0,30.0,0.0,30.0,30.0,5,76.0,Priorizou Av. Tancredo Neves
+98,SMA,0.0,30.0,0.0,30.0,30.0,5,81.0,Priorizou Av. Tancredo Neves
+99,SMA,0.0,30.0,0.0,30.0,30.0,5,86.0,Priorizou Av. Tancredo Neves
+100,SMA,0.0,30.0,0.0,30.0,30.0,5,91.0,Priorizou Av. Tancredo Neves
+101,SMA,0.0,30.0,0.0,30.0,30.0,5,96.0,Priorizou Av. Tancredo Neves
+102,SMA,0.0,30.0,0.0,30.0,30.0,5,101.0,Priorizou Av. Tancredo Neves
+103,SMA,0.0,30.0,0.0,30.0,30.0,5,106.0,Priorizou Av. Tancredo Neves
+104,SMA,0.0,30.0,0.0,30.0,30.0,5,111.0,Priorizou Av. Tancredo Neves
+105,SMA,0.0,30.0,0.0,30.0,30.0,5,116.0,Priorizou Av. Tancredo Neves
+106,SMA,0.0,30.0,0.0,30.0,30.0,5,121.0,Priorizou Av. Tancredo Neves
+107,SMA,0.0,30.0,0.0,30.0,30.0,5,126.0,Priorizou Av. Tancredo Neves
+108,SMA,0.0,30.0,0.0,30.0,30.0,5,131.0,Priorizou Av. Tancredo Neves
+109,SMA,0.0,30.0,0.0,30.0,30.0,5,136.0,Priorizou Av. Tancredo Neves
+110,SMA,0.0,30.0,0.0,30.0,30.0,5,141.0,Priorizou Av. Tancredo Neves
+111,SMA,0.0,30.0,0.0,30.0,30.0,5,146.0,Priorizou Av. Tancredo Neves
+112,SMA,0.0,30.0,0.0,30.0,30.0,5,151.0,Priorizou Av. Tancredo Neves
+113,SMA,0.0,30.0,0.0,30.0,30.0,5,156.0,Priorizou Av. Tancredo Neves
+114,SMA,0.0,30.0,0.0,30.0,30.0,5,161.0,Priorizou Av. Tancredo Neves
+115,SMA,0.0,30.0,0.0,30.0,30.0,5,166.0,Priorizou Av. Tancredo Neves
+116,SMA,0.0,30.0,0.0,30.0,30.0,5,171.0,Priorizou Av. Tancredo Neves
+117,SMA,0.0,30.0,0.0,30.0,30.0,5,176.0,Priorizou Av. Tancredo Neves
+118,SMA,0.0,30.0,0.0,30.0,30.0,5,181.0,Priorizou Av. Tancredo Neves
+119,SMA,0.0,30.0,0.0,30.0,30.0,5,186.0,Priorizou Av. Tancredo Neves
+120,SMA,0.0,30.0,0.0,30.0,30.0,5,191.0,Priorizou Av. Tancredo Neves
+121,SMA,0.0,30.0,0.0,30.0,30.0,5,196.0,Priorizou Av. Tancredo Neves
+122,SMA,0.0,30.0,0.0,30.0,30.0,5,201.0,Priorizou Av. Tancredo Neves
+123,SMA,0.0,30.0,0.0,30.0,30.0,5,206.0,Priorizou Av. Tancredo Neves
+124,SMA,0.0,30.0,0.0,30.0,30.0,5,211.0,Priorizou Av. Tancredo Neves
+125,SMA,0.0,30.0,0.0,30.0,30.0,5,216.0,Priorizou Av. Tancredo Neves
+126,SMA,0.0,30.0,0.0,30.0,30.0,5,221.0,Priorizou Av. Tancredo Neves
+127,SMA,0.0,30.0,0.0,30.0,30.0,5,226.0,Abriu R. Joao Ouro (Alivio)
+128,SMA,3.5,24.0,3.5,24.0,27.5,5,184.0,Escoando R. Joao Ouro
+129,SMA,3.5,12.0,3.5,12.0,15.5,3,96.0,Escoando R. Joao Ouro
+130,SMA,20.0,12.0,20.0,12.0,32.0,5,50.0,Escoando R. Joao Ouro
+131,SMA,20.0,6.0,20.0,6.0,26.0,4,6.0,Escoando R. Joao Ouro
+132,SMA,26.0,0.0,26.0,0.0,26.0,4,9.0,Escoando R. Joao Ouro
+133,SMA,35.5,0.0,35.5,0.0,35.5,6,12.0,Escoando R. Joao Ouro
+134,SMA,35.5,0.0,35.5,0.0,35.5,6,16.0,Escoando R. Joao Ouro
+135,SMA,41.5,0.0,41.5,0.0,41.5,7,22.0,Retornou Verde p/ Av. Tancredo
+136,SMA,35.0,0.0,35.0,0.0,35.0,5,2.0,Priorizou Av. Tancredo Neves
+137,SMA,25.5,9.5,25.5,9.5,35.0,5,0.0,Priorizou Av. Tancredo Neves
+138,SMA,6.0,15.5,6.0,15.5,21.5,4,1.0,Priorizou Av. Tancredo Neves
+139,SMA,3.5,21.5,3.5,21.5,25.0,5,1.0,Priorizou Av. Tancredo Neves
+140,SMA,0.0,27.5,0.0,27.5,27.5,5,3.0,Priorizou Av. Tancredo Neves
+141,SMA,0.0,33.5,0.0,33.5,33.5,6,7.0,Priorizou Av. Tancredo Neves
+142,SMA,0.0,33.5,0.0,33.5,33.5,6,11.0,Priorizou Av. Tancredo Neves
+143,SMA,0.0,33.5,0.0,33.5,33.5,6,17.0,Priorizou Av. Tancredo Neves
+144,SMA,0.0,33.5,0.0,33.5,33.5,6,23.0,Priorizou Av. Tancredo Neves
+145,SMA,0.0,33.5,0.0,33.5,33.5,6,29.0,Priorizou Av. Tancredo Neves
+146,SMA,0.0,33.5,0.0,33.5,33.5,6,35.0,Priorizou Av. Tancredo Neves
+147,SMA,0.0,33.5,0.0,33.5,33.5,6,41.0,Priorizou Av. Tancredo Neves
+148,SMA,0.0,33.5,0.0,33.5,33.5,6,47.0,Priorizou Av. Tancredo Neves
+149,SMA,0.0,33.5,0.0,33.5,33.5,6,53.0,Priorizou Av. Tancredo Neves
+150,SMA,0.0,33.5,0.0,33.5,33.5,6,59.0,Abriu R. Joao Ouro (Alivio)
+151,SMA,0.0,30.0,0.0,30.0,30.0,5,52.0,Escoando R. Joao Ouro
+152,SMA,0.0,24.0,0.0,24.0,24.0,4,45.0,Escoando R. Joao Ouro
+153,SMA,6.0,30.0,6.0,30.0,36.0,6,38.0,Escoando R. Joao Ouro
+154,SMA,12.0,18.0,12.0,18.0,30.0,5,28.0,Escoando R. Joao Ouro
+155,SMA,21.5,12.0,21.5,12.0,33.5,6,17.0,Escoando R. Joao Ouro
+156,SMA,21.5,6.0,21.5,6.0,27.5,5,6.0,Escoando R. Joao Ouro
+157,SMA,27.5,0.0,27.5,0.0,27.5,5,10.0,Escoando R. Joao Ouro
+158,SMA,37.0,0.0,37.0,0.0,37.0,7,15.0,Retornou Verde p/ Av. Tancredo
+159,SMA,15.5,9.5,15.5,9.5,25.0,5,2.0,Priorizou Av. Tancredo Neves
+160,SMA,6.0,9.5,6.0,9.5,15.5,3,1.0,Priorizou Av. Tancredo Neves
+161,SMA,0.0,21.5,0.0,21.5,21.5,4,1.0,Priorizou Av. Tancredo Neves
+162,SMA,0.0,31.0,0.0,31.0,31.0,6,3.0,Priorizou Av. Tancredo Neves
+163,SMA,0.0,31.0,0.0,31.0,31.0,6,7.0,Priorizou Av. Tancredo Neves
+164,SMA,0.0,31.0,0.0,31.0,31.0,6,12.0,Priorizou Av. Tancredo Neves
+165,SMA,0.0,31.0,0.0,31.0,31.0,6,17.0,Priorizou Av. Tancredo Neves
+166,SMA,0.0,31.0,0.0,31.0,31.0,6,23.0,Priorizou Av. Tancredo Neves
+167,SMA,0.0,31.0,0.0,31.0,31.0,6,29.0,Priorizou Av. Tancredo Neves
+168,SMA,0.0,31.0,0.0,31.0,31.0,6,35.0,Priorizou Av. Tancredo Neves
+169,SMA,0.0,31.0,0.0,31.0,31.0,6,41.0,Priorizou Av. Tancredo Neves
+170,SMA,0.0,31.0,0.0,31.0,31.0,6,47.0,Priorizou Av. Tancredo Neves
+171,SMA,0.0,31.0,0.0,31.0,31.0,6,53.0,Priorizou Av. Tancredo Neves
+172,SMA,0.0,31.0,0.0,31.0,31.0,6,59.0,Priorizou Av. Tancredo Neves
+173,SMA,0.0,31.0,0.0,31.0,31.0,6,65.0,Abriu R. Joao Ouro (Alivio)
+174,SMA,0.0,27.5,0.0,27.5,27.5,5,57.0,Escoando R. Joao Ouro
+175,SMA,0.0,15.5,0.0,15.5,15.5,3,35.0,Escoando R. Joao Ouro
+176,SMA,6.0,6.0,6.0,6.0,12.0,2,13.0,Escoando R. Joao Ouro
+177,SMA,6.0,0.0,6.0,0.0,6.0,1,1.0,Escoando R. Joao Ouro
+178,SMA,19.5,0.0,19.5,0.0,19.5,2,2.0,Escoando R. Joao Ouro
+179,SMA,29.0,0.0,29.0,0.0,29.0,4,5.0,Escoando R. Joao Ouro
+180,SMA,38.5,0.0,38.5,0.0,38.5,6,8.0,Escoando R. Joao Ouro
+181,SMA,50.5,0.0,50.5,0.0,50.5,8,14.0,Retornou Verde p/ Av. Tancredo
+182,SMA,32.5,0.0,32.5,0.0,32.5,5,2.0,Priorizou Av. Tancredo Neves
+183,SMA,19.0,12.0,19.0,12.0,31.0,6,0.0,Priorizou Av. Tancredo Neves
+184,SMA,12.0,21.5,12.0,21.5,33.5,6,0.0,Priorizou Av. Tancredo Neves
+185,SMA,0.0,27.5,0.0,27.5,27.5,5,1.0,Priorizou Av. Tancredo Neves
+186,SMA,0.0,33.5,0.0,33.5,33.5,6,3.0,Priorizou Av. Tancredo Neves
+187,SMA,0.0,33.5,0.0,33.5,33.5,6,7.0,Priorizou Av. Tancredo Neves
+188,SMA,0.0,33.5,0.0,33.5,33.5,6,12.0,Priorizou Av. Tancredo Neves
+189,SMA,0.0,33.5,0.0,33.5,33.5,6,17.0,Priorizou Av. Tancredo Neves
+190,SMA,0.0,33.5,0.0,33.5,33.5,6,23.0,Priorizou Av. Tancredo Neves
+191,SMA,0.0,33.5,0.0,33.5,33.5,6,29.0,Priorizou Av. Tancredo Neves
+192,SMA,0.0,33.5,0.0,33.5,33.5,6,35.0,Priorizou Av. Tancredo Neves
+193,SMA,0.0,33.5,0.0,33.5,33.5,6,41.0,Priorizou Av. Tancredo Neves
+194,SMA,0.0,33.5,0.0,33.5,33.5,6,47.0,Priorizou Av. Tancredo Neves
+195,SMA,0.0,33.5,0.0,33.5,33.5,6,53.0,Priorizou Av. Tancredo Neves
+196,SMA,0.0,33.5,0.0,33.5,33.5,6,59.0,Abriu R. Joao Ouro (Alivio)
+197,SMA,6.0,27.5,6.0,27.5,33.5,6,52.0,Escoando R. Joao Ouro
+198,SMA,6.0,27.5,6.0,27.5,33.5,6,46.0,Escoando R. Joao Ouro
+199,SMA,6.0,24.0,6.0,24.0,30.0,5,41.0,Escoando R. Joao Ouro
+200,SMA,6.0,12.0,6.0,12.0,18.0,3,30.0,Escoando R. Joao Ouro
+201,SMA,18.0,12.0,18.0,12.0,30.0,5,18.0,Escoando R. Joao Ouro
+202,SMA,27.5,6.0,27.5,6.0,33.5,6,7.0,Escoando R. Joao Ouro
+203,SMA,33.5,0.0,33.5,0.0,33.5,6,12.0,Escoando R. Joao Ouro
+204,SMA,43.0,0.0,43.0,0.0,43.0,8,17.0,Retornou Verde p/ Av. Tancredo
+205,SMA,27.5,0.0,27.5,0.0,27.5,5,2.0,Priorizou Av. Tancredo Neves
+206,SMA,21.5,6.0,21.5,6.0,27.5,5,0.0,Priorizou Av. Tancredo Neves
+207,SMA,24.0,9.5,24.0,9.5,33.5,6,3.0,Priorizou Av. Tancredo Neves
+208,SMA,12.0,21.5,12.0,21.5,33.5,6,5.0,Priorizou Av. Tancredo Neves
+209,SMA,12.0,31.0,12.0,31.0,43.0,8,8.0,Priorizou Av. Tancredo Neves
+210,SMA,0.0,31.0,0.0,31.0,31.0,6,12.0,Priorizou Av. Tancredo Neves
+211,SMA,0.0,31.0,0.0,31.0,31.0,6,18.0,Priorizou Av. Tancredo Neves
+212,SMA,0.0,31.0,0.0,31.0,31.0,6,24.0,Priorizou Av. Tancredo Neves
+213,SMA,0.0,31.0,0.0,31.0,31.0,6,30.0,Priorizou Av. Tancredo Neves
+214,SMA,0.0,31.0,0.0,31.0,31.0,6,36.0,Priorizou Av. Tancredo Neves
+215,SMA,0.0,31.0,0.0,31.0,31.0,6,42.0,Priorizou Av. Tancredo Neves
+216,SMA,0.0,31.0,0.0,31.0,31.0,6,48.0,Priorizou Av. Tancredo Neves
+217,SMA,0.0,31.0,0.0,31.0,31.0,6,54.0,Priorizou Av. Tancredo Neves
+218,SMA,0.0,31.0,0.0,31.0,31.0,6,60.0,Priorizou Av. Tancredo Neves
+219,SMA,0.0,31.0,0.0,31.0,31.0,6,66.0,Abriu R. Joao Ouro (Alivio)
+220,SMA,3.5,27.5,3.5,27.5,31.0,6,58.0,Escoando R. Joao Ouro
+221,SMA,3.5,15.5,3.5,15.5,19.0,4,37.0,Escoando R. Joao Ouro
+222,SMA,3.5,9.5,3.5,9.5,13.0,3,14.0,Escoando R. Joao Ouro
+223,SMA,3.5,0.0,3.5,0.0,3.5,1,3.0,Escoando R. Joao Ouro
+224,SMA,15.5,0.0,15.5,0.0,15.5,3,4.0,Escoando R. Joao Ouro
+225,SMA,15.5,0.0,15.5,0.0,15.5,3,7.0,Escoando R. Joao Ouro
+226,SMA,31.0,0.0,31.0,0.0,31.0,6,10.0,Escoando R. Joao Ouro
+227,SMA,31.0,0.0,31.0,0.0,31.0,6,14.0,Retornou Verde p/ Av. Tancredo
+228,SMA,29.5,0.0,29.5,0.0,29.5,5,0.0,Priorizou Av. Tancredo Neves
+229,SMA,21.5,12.0,21.5,12.0,33.5,6,0.0,Priorizou Av. Tancredo Neves
+230,SMA,6.0,18.0,6.0,18.0,24.0,4,1.0,Priorizou Av. Tancredo Neves
+231,SMA,0.0,27.5,0.0,27.5,27.5,5,3.0,Priorizou Av. Tancredo Neves
+232,SMA,0.0,33.5,0.0,33.5,33.5,6,6.0,Priorizou Av. Tancredo Neves
+233,SMA,0.0,33.5,0.0,33.5,33.5,6,10.0,Priorizou Av. Tancredo Neves
+234,SMA,0.0,33.5,0.0,33.5,33.5,6,14.0,Priorizou Av. Tancredo Neves
+235,SMA,0.0,33.5,0.0,33.5,33.5,6,20.0,Priorizou Av. Tancredo Neves
+236,SMA,0.0,33.5,0.0,33.5,33.5,6,26.0,Priorizou Av. Tancredo Neves
+237,SMA,0.0,33.5,0.0,33.5,33.5,6,32.0,Priorizou Av. Tancredo Neves
+238,SMA,0.0,33.5,0.0,33.5,33.5,6,38.0,Priorizou Av. Tancredo Neves
+239,SMA,0.0,33.5,0.0,33.5,33.5,6,44.0,Priorizou Av. Tancredo Neves
+240,SMA,0.0,33.5,0.0,33.5,33.5,6,50.0,Priorizou Av. Tancredo Neves

@@ -4,9 +4,9 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "checkin_2"))
+sys.path.insert(0, str(ROOT))
 
-from modelo_baseline import rodar_modelo_baseline
+from src.aplicacao.modelo_baseline import rodar_modelo_baseline
 
 
 def test_baseline_sem_fila_quando_capacidade_suficiente(tmp_path):

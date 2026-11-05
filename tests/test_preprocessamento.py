@@ -4,9 +4,9 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "checkin_2"))
+sys.path.insert(0, str(ROOT))
 
-from gerador_dados_sma import limpar_dados, preprocessar_para_agentes
+from src.aplicacao.gerador_dados import limpar_dados, preprocessar_para_agentes
 
 
 def test_limpeza_remove_duplicados_e_valores_invalidos():
