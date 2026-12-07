@@ -194,6 +194,7 @@ class SimuladorAoVivo:
         from src.dados.repositorio import RepositorioDados
         self.repositorio = RepositorioDados()
         self.historico_telemetria = []
+        self.historico_agentes = []
         self.historico_mensagens = []
         self.historico_infracoes = []
         self._ultimo_segundo_amostragem = -1
@@ -1103,6 +1104,11 @@ class SimuladorAoVivo:
                 "veiculos_ativos": len(self.mundo.veiculos),
                 "total_infracoes": self.total_infracoes,
             })
+            from src.aplicacao.relatorio_agentes import isolar_amostra
+
+            self.historico_agentes.extend(
+                isolar_amostra(self.telemetria_agentes, seg_int, self.modo_controle)
+            )
 
     def passo_simulacao(self, dt=1.0 / 30.0):
         """Executa um passo completo do mundo físico e dos agentes (útil para testes e loop GUI)."""
@@ -1147,14 +1153,44 @@ class SimuladorAoVivo:
         c1 = self.repositorio.salvar_telemetria_ao_vivo(df_telem)
         c2 = self.repositorio.salvar_mensagens_agentes_ao_vivo(df_msgs)
         c3 = self.repositorio.salvar_infracoes_ao_vivo(df_infr)
+        relatorios = self.salvar_relatorios_agentes()
 
         print("\n=====================================================================")
         print(" SESSAO AO VIVO FINALIZADA E DADOS GRAVADOS COM SUCESSO EM dados/:")
         print(f"  1. Telemetria segundo a segundo: {os.path.basename(c1)} ({len(df_telem)} registros)")
         print(f"  2. Barramento FIPA dos Agentes:  {os.path.basename(c2)} ({len(df_msgs)} mensagens)")
         print(f"  3. Infracoes Autuadas na Camera: {os.path.basename(c3)} ({len(df_infr)} infracoes)")
+        for agente, caminho in relatorios.items():
+            if agente == "dashboard":
+                continue
+            print(f"  - Relatorio isolado ({agente}): {os.path.basename(caminho)}")
+        print(f"  - Dashboard individual: {os.path.basename(relatorios['dashboard'])}")
         print("=====================================================================\n")
         return c1, c2, c3
+
+    def salvar_relatorios_agentes(self):
+        """Persiste um CSV por agente e o dashboard 2x2 de funcionamento."""
+        import pandas as pd
+
+        from src.aplicacao.relatorio_agentes import ORDEM_AGENTES, colunas_do_agente, serie_por_agente
+        from src.apresentacao.visualizador_dashboards import VisualizadorDashboards
+
+        grupos = serie_por_agente(self.historico_agentes)
+        caminhos = {}
+        for agente in ORDEM_AGENTES:
+            df_agente = pd.DataFrame(grupos[agente], columns=list(colunas_do_agente(agente)))
+            caminhos[agente] = self.repositorio.salvar_relatorio_agente(agente, df_agente)
+        caminhos["dashboard"] = VisualizadorDashboards(self.repositorio).exibir_dashboard_agentes(
+            self.historico_agentes
+        )
+        return caminhos
+
+    def gerar_relatorio_funcionamento(self, segundos=4.0, dt=0.5):
+        """Roda a simulação sem abrir janela e grava o relatório individual dos 4 agentes."""
+        passos = max(1, int(round(float(segundos) / float(dt))))
+        for _ in range(passos):
+            self.passo_simulacao(dt)
+        return self.salvar_relatorios_agentes()
 
     def renderizar_quadro(self):
         canvas = np.zeros((self.altura, self.largura, 3), dtype=np.uint8)

@@ -116,6 +116,41 @@ class VisualizadorDashboards:
             plt.close()
             print(f"=> Gráfico Comparativo SUMO (Baseline vs SMA) salvo em: {caminho_comp_png}")
 
+    def exibir_dashboard_agentes(self, amostras) -> str:
+        """
+        Quatro painéis isolados: visão, fiscal da Tancredo, fiscal da João Ouro
+        e coordenador. Cada curva usa só a métrica principal daquele agente.
+        """
+        from src.aplicacao.relatorio_agentes import ORDEM_AGENTES, ROTULOS_AGENTES, serie_por_agente
+
+        grupos = serie_por_agente(amostras or [])
+        fig, eixos = plt.subplots(2, 2, figsize=(12, 8))
+        for eixo, agente in zip(eixos.ravel(), ORDEM_AGENTES):
+            serie = grupos[agente]
+            if serie:
+                eixo.plot(
+                    [linha["tempo_s"] for linha in serie],
+                    [linha["metrica_principal"] for linha in serie],
+                    marker="o",
+                    linewidth=2,
+                )
+                eixo.set_ylabel(str(serie[0]["metrica_principal_nome"]))
+            else:
+                eixo.set_ylabel("sem amostras")
+            eixo.set_title(ROTULOS_AGENTES[agente], fontsize=11)
+            eixo.set_xlabel("Tempo (s)")
+            eixo.grid(True, linestyle=":", alpha=0.6)
+
+        fig.suptitle("Funcionamento individual dos 4 agentes", fontsize=14)
+        caminho = os.path.join(
+            self.repositorio.diretorio_base, "dashboard_agentes_individuais.png"
+        )
+        fig.tight_layout()
+        fig.savefig(caminho)
+        plt.close(fig)
+        print(f"=> Dashboard individual dos agentes salvo em: {caminho}")
+        return caminho
+
 
 # Alias para retrocompatibilidade
 VisualizadorUI = VisualizadorDashboards

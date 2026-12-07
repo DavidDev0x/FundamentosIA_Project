@@ -77,7 +77,14 @@ Imprime Performance, Environment, Actuators e Sensors da Visão Computacional, d
 & ".\.venv\Scripts\python.exe" -m pytest tests/test_matriz_peas.py -q
 ```
 
-### 5. Rodar a Bateria de Testes Automatizados
+### 5. Relatório e dashboard individual dos 4 agentes
+Gera um CSV por agente (`relatorio_agente_*.csv`) e o gráfico `dashboard_agentes_individuais.png`, cada painel só com a métrica daquele agente.
+```powershell
+& ".\.venv\Scripts\python.exe" "main.py" --relatorio-agentes --segundos 8
+& ".\.venv\Scripts\python.exe" -m pytest tests/test_relatorio_agentes.py -q
+```
+
+### 6. Rodar a Bateria de Testes Automatizados
 ```powershell
 & ".\.venv\Scripts\python.exe" -m pytest
 ```
