@@ -65,6 +65,11 @@ def main():
         default=8.0,
         help="Duração da sessão usada por --relatorio-agentes (padrão: 8 segundos simulados)",
     )
+    parser.add_argument(
+        "--demanda",
+        default="",
+        help="Quantidade exata de veiculos (40 ou 40v) ou taxa de demanda (1.5x). No modo ao vivo, tambem da para digitar com a tecla I",
+    )
     args = parser.parse_args()
 
     if args.peas:
@@ -74,14 +79,26 @@ def main():
     if args.relatorio_agentes:
         print("=== RELATÓRIO INDIVIDUAL DOS 4 AGENTES ===")
         sim = SimuladorAoVivo(semente=42)
+        if args.demanda:
+            print(sim.aplicar_texto_demanda(args.demanda))
         caminhos = sim.gerar_relatorio_funcionamento(segundos=args.segundos, dt=0.5)
         for agente, caminho in caminhos.items():
             print(f"  {agente}: {caminho}")
         return
 
+    if args.demanda and not args.ao_vivo:
+        from src.dominio.entrada_demanda import descrever_pedido, interpretar_entrada_demanda
+
+        pedido = interpretar_entrada_demanda(args.demanda)
+        print(descrever_pedido(pedido))
+        print(pedido)
+        return
+
     # Modo 1: Centro de Controle Interativo Ao Vivo (OpenCV)
     if args.ao_vivo:
         sim = SimuladorAoVivo()
+        if args.demanda:
+            print(sim.aplicar_texto_demanda(args.demanda))
         sim.executar()
         return
 

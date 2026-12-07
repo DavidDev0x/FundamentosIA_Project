@@ -18,6 +18,7 @@ from .matriz_peas import (
     integrar_peas_na_telemetria,
     matriz_peas_formal,
 )
+from .entrada_demanda import EntradaDemandaInvalida, aplicar_no_mundo, interpretar_entrada_demanda
 
 __all__ = [
     "Via",
@@ -35,5 +36,8 @@ __all__ = [
     "EspecificacaoPEAS",
     "integrar_peas_na_telemetria",
     "matriz_peas_formal",
+    "EntradaDemandaInvalida",
+    "aplicar_no_mundo",
+    "interpretar_entrada_demanda",
 ]
 

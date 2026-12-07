@@ -50,9 +50,16 @@ Trânsito em movimento com 0 colisões, detecção por visão computacional, bou
 *Controles:*
 - `[M]` Alternar entre SMA Adaptativo e Semáforo Fixo
 - `[ESPAÇO]` Pausar / Continuar
-- `[+] / [-]` Ajustar volume de tráfego (hora de pico)
+- `[I]` Abrir o campo de demanda, digitar a quantidade (`40` ou `40v`) ou a taxa (`1.5x`) e confirmar com Enter
+- `[+] / [-]` Ajustar a taxa de fluxo e voltar ao modo de taxa
 - `[R]` Reiniciar simulação
 - `[Q]` Sair
+
+Também é possível informar a demanda ao abrir o centro de controle:
+```powershell
+& ".\.venv\Scripts\python.exe" "main.py" --ao-vivo --demanda 40v
+& ".\.venv\Scripts\python.exe" -m pytest tests/test_entrada_demanda.py -q
+```
 
 ### 2. Rodar o Pipeline Completo (Geração de Dashboards e Relatórios)
 Processa a câmera OpenCV, roda o SMA em rede, executa o experimento no Eclipse SUMO e gera os gráficos:
