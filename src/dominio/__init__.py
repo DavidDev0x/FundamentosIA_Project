@@ -11,6 +11,13 @@ from .agentes import (
     AgenteCoordenadorPreditivo,
 )
 from .mundo_trafego import MundoTrafego, Veiculo
+from .matriz_peas import (
+    IDS_AGENTES_PEAS,
+    MATRIZ_PEAS,
+    EspecificacaoPEAS,
+    integrar_peas_na_telemetria,
+    matriz_peas_formal,
+)
 
 __all__ = [
     "Via",
@@ -23,5 +30,10 @@ __all__ = [
     "AgenteCoordenadorPreditivo",
     "MundoTrafego",
     "Veiculo",
+    "IDS_AGENTES_PEAS",
+    "MATRIZ_PEAS",
+    "EspecificacaoPEAS",
+    "integrar_peas_na_telemetria",
+    "matriz_peas_formal",
 ]
 

@@ -70,7 +70,14 @@ Ou abrir o aplicativo SUMO diretamente:
 & ".\.venv\Scripts\sumo-gui.exe" ".\sumo_aracaju\aracaju.sumocfg"
 ```
 
-### 4. Rodar a Bateria de Testes Automatizados
+### 4. Matriz PEAS formal dos 4 agentes
+Imprime Performance, Environment, Actuators e Sensors da Visão Computacional, dos dois fiscais e do coordenador. A mesma matriz alimenta o painel ao vivo.
+```powershell
+& ".\.venv\Scripts\python.exe" "main.py" --peas
+& ".\.venv\Scripts\python.exe" -m pytest tests/test_matriz_peas.py -q
+```
+
+### 5. Rodar a Bateria de Testes Automatizados
 ```powershell
 & ".\.venv\Scripts\python.exe" -m pytest
 ```

@@ -167,7 +167,8 @@ class SimuladorAoVivo:
         self.altura_barramento = 130          # Barra inferior de mensagens entre agentes
         self.largura_painel = 420             # Painel lateral direito dos agentes
         self.largura = self.largura_mapa + self.largura_painel   # 1380 px
-        self.altura = self.altura_mapa + self.altura_barramento  # 770 px
+        # +80 px para a linha PEAS de cada um dos 4 cartões
+        self.altura = self.altura_mapa + self.altura_barramento + 80
 
         self.mundo = MundoTrafego(semente=semente, taxa_fluxo=1.0)
 
@@ -240,6 +241,10 @@ class SimuladorAoVivo:
                 "intervencoes": 0,
             },
         }
+
+        from src.dominio.matriz_peas import integrar_peas_na_telemetria
+
+        integrar_peas_na_telemetria(self.telemetria_agentes)
 
         self.log_mensagens = deque(maxlen=4)
         self._ultimo_segundo_log = -1
@@ -934,11 +939,12 @@ class SimuladorAoVivo:
             px + 12,
             y,
             self.largura - 12,
-            122,
+            142,
             "1. AGENTE VISAO COMPUTACIONAL (OpenCV)",
             (0, 215, 255),
             [
-                f"Papel: {vis['papel']}",
+                f"Papel: {vis['papel'][:58]}",
+                vis["peas_painel"],
                 f"Ativos: {vis['ativos']} (Car:{ct['Carro']} Moto:{ct['Moto']} Onib:{ct['Onibus']} Cam:{ct['Caminhao']})",
                 f"Infracoes Autuadas: {self.total_infracoes} total ({vis['infracoes_ativas']} na cena)",
                 f"Ultima Leitura: {self.ultimo_veiculo_detectado[:44]}",
@@ -952,11 +958,12 @@ class SimuladorAoVivo:
             px + 12,
             y + 10,
             self.largura - 12,
-            148,
+            168,
             "2. AGENTE FISCAL 1 (AV. TANCREDO NEVES)",
             (80, 235, 130),
             [
-                f"Papel: {f1['papel']}",
+                f"Papel: {f1['papel'][:58]}",
+                f1["peas_painel"],
                 f"Fila SE: {f1['fila_se_m']}m | Fila NW: {f1['fila_nw_m']}m | Total: {f1['fila_total_m']}m",
                 f"Ocupacao ROI: {f1['ocupacao_pct']}% | Parados: {f1['parados']} | Espera Max: {f1['espera_max_s']}s",
                 f"Pressao Arterial Calculada (P1): {f1['pressao']}",
@@ -972,11 +979,12 @@ class SimuladorAoVivo:
             px + 12,
             y + 10,
             self.largura - 12,
-            148,
+            168,
             "3. AGENTE FISCAL 2 (R. JOAO OURO + ALCA)",
             (80, 195, 255),
             [
-                f"Papel: {f2['papel']}",
+                f"Papel: {f2['papel'][:58]}",
+                f2["peas_painel"],
                 f"Fila Semaforo: {f2['fila_semaforo_m']}m / {int(f2['capacidade_m'])}m ({f2['parados_semaforo']} parados)",
                 f"Alca Livre Triangular: {f2['veiculos_alca']} veic | Espera Max: {f2['espera_max_s']}s",
                 f"Pressao Transversal Calculada (P2): {f2['pressao']}",
@@ -993,11 +1001,12 @@ class SimuladorAoVivo:
             px + 12,
             y + 10,
             self.largura - 12,
-            145,
+            165,
             f"4. AGENTE COORDENADOR ({self.modo_controle})",
             cor_modo,
             [
-                f"Papel: {coord['papel']}",
+                f"Papel: {coord['papel'][:58]}",
+                coord["peas_painel"],
                 f"Disputa: {coord['comparativo']}",
                 f"Decisao: {coord['regra_ativa'][:46]}",
                 f"Proximo Passo: {coord['proxima_condicao'][:44]}",

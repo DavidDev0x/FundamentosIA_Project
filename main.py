@@ -15,6 +15,7 @@ if RAIZ_PROJETO not in sys.path:
 from src.aplicacao.simulador_service import SimuladorService
 from src.apresentacao.visualizador_dashboards import VisualizadorDashboards
 from src.apresentacao.simulador_ao_vivo import SimuladorAoVivo
+from src.dominio.matriz_peas import renderizar_matriz_peas_texto
 
 
 def main():
@@ -48,7 +49,16 @@ def main():
         action="store_true",
         help="Abre automaticamente a imagem da câmera OpenCV (visao_computacional_aracaju.png)",
     )
+    parser.add_argument(
+        "--peas",
+        action="store_true",
+        help="Exibe a matriz PEAS formal dos 4 agentes e encerra",
+    )
     args = parser.parse_args()
+
+    if args.peas:
+        print(renderizar_matriz_peas_texto())
+        return
 
     # Modo 1: Centro de Controle Interativo Ao Vivo (OpenCV)
     if args.ao_vivo:
