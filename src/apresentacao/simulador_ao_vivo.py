@@ -185,6 +185,9 @@ class SimuladorAoVivo:
         self.ciclo_fixo_s = 18.0
 
         self.pausado = False
+        self.editando_demanda = False
+        self.buffer_demanda = ""
+        self.erro_demanda = ""
         self.ultimo_veiculo_detectado = "Aguardando leituras..."
         self.infracoes_vistas = set()
         self.total_infracoes = 0
@@ -916,7 +919,7 @@ class SimuladorAoVivo:
         cor_col = (90, 245, 110) if sobreposicoes == 0 else (60, 60, 255)
         cv2.putText(
             canvas,
-            f"Colisoes/Sobreposicoes: {sobreposicoes} (Fisica Verificada) | Fluxo: {self.mundo.taxa_fluxo:.1f}x",
+            f"Colisoes/Sobreposicoes: {sobreposicoes} (Fisica Verificada) | {self._resumo_demanda()}",
             (px + 16, 49),
             cv2.FONT_HERSHEY_SIMPLEX,
             0.35,
@@ -1011,21 +1014,22 @@ class SimuladorAoVivo:
         cv2.rectangle(canvas, (px + 12, y_rod), (self.largura - 12, self.altura - 10), (65, 75, 95), 1)
         cv2.putText(
             canvas,
-            "[M] Alternar SMA vs Fixo | [ESPACO] Pausar | [R] Reiniciar",
-            (px + 20, y_rod + 25),
+            "[M] SMA/Fixo | [ESPACO] Pausa | [R] Reinicia | [I] Digita demanda",
+            (px + 20, y_rod + 22),
             cv2.FONT_HERSHEY_SIMPLEX,
-            0.35,
+            0.34,
             (0, 225, 255),
             1,
             cv2.LINE_AA,
         )
+        cor_campo = (0, 220, 255) if self.editando_demanda else (215, 220, 230)
         cv2.putText(
             canvas,
-            "[+] / [-] Ajustar Volume de Trafego | [Q / ESC] Fechar",
-            (px + 20, y_rod + 50),
+            self._texto_campo_demanda()[:64],
+            (px + 20, y_rod + 48),
             cv2.FONT_HERSHEY_SIMPLEX,
-            0.35,
-            (215, 220, 230),
+            0.36,
+            cor_campo,
             1,
             cv2.LINE_AA,
         )
@@ -1072,6 +1076,71 @@ class SimuladorAoVivo:
             if larg_b > 0:
                 cv2.rectangle(canvas, (bx1, by1), (bx1 + larg_b, by2), cor_b, -1)
         return y2
+
+    def _resumo_demanda(self):
+        if self.mundo.quantidade_alvo is not None:
+            return f"Veiculos alvo: {self.mundo.quantidade_alvo}"
+        return f"Fluxo: {self.mundo.taxa_fluxo:.1f}x"
+
+    def _texto_campo_demanda(self):
+        if self.erro_demanda and self.editando_demanda:
+            return self.erro_demanda
+        if self.editando_demanda:
+            return f"Demanda: {self.buffer_demanda}_  Enter confirma | Esc cancela"
+        return f"Demanda [I]: {self._resumo_demanda()} | ex.: 40v ou 1.5x"
+
+    def aplicar_texto_demanda(self, texto: str) -> str:
+        """Aplica a quantidade exata de veículos ou a taxa digitada pelo usuário."""
+        from src.dominio.entrada_demanda import aplicar_no_mundo, descrever_pedido
+
+        pedido = aplicar_no_mundo(self.mundo, texto)
+        self.editando_demanda = False
+        self.buffer_demanda = ""
+        self.erro_demanda = ""
+        return descrever_pedido(pedido)
+
+    def processar_tecla_demanda(self, key: int) -> bool:
+        """
+        Consome a tecla quando o campo de demanda está aberto.
+        Retorna True se a tecla não deve acionar outro atalho.
+        """
+        if key in (255, -1):
+            return False
+        if not self.editando_demanda:
+            if key in (ord("i"), ord("I")):
+                self.editando_demanda = True
+                self.buffer_demanda = ""
+                self.erro_demanda = ""
+                return True
+            return False
+        if key in (13, 10):
+            self._confirmar_campo_demanda()
+            return True
+        if key == 27:
+            self.editando_demanda = False
+            self.buffer_demanda = ""
+            self.erro_demanda = ""
+            return True
+        if key in (8, 127):
+            self.erro_demanda = ""
+            self.buffer_demanda = self.buffer_demanda[:-1]
+            return True
+        if 32 <= key <= 126:
+            caractere = chr(key)
+            if caractere.lower() in "0123456789vtx.=," and len(self.buffer_demanda) < 16:
+                self.erro_demanda = ""
+                self.buffer_demanda += caractere
+            return True
+        return True
+
+    def _confirmar_campo_demanda(self):
+        from src.dominio.entrada_demanda import EntradaDemandaInvalida
+
+        try:
+            self.aplicar_texto_demanda(self.buffer_demanda)
+        except EntradaDemandaInvalida as erro:
+            self.editando_demanda = True
+            self.erro_demanda = str(erro)
 
     def _amostrar_telemetria(self):
         seg_int = int(self.mundo.t)
@@ -1166,7 +1235,7 @@ class SimuladorAoVivo:
         print(" SIMULADOR AO VIVO: AV. PRES. TANCREDO NEVES x R. JOÃO OURO (SMA)")
         print(" - Geometria anti-colisão verificada (0 sobreposições)")
         print(" - Painel detalhado da função e comunicação de cada Agente de IA")
-        print(" - Teclas: [M] SMA vs Fixo | [ESPAÇO] Pausa | [+/-] Fluxo | [Q] Sair")
+        print(" - Teclas: [M] SMA vs Fixo | [ESPACO] Pausa | [I] Demanda | [Q] Sair")
         print("=====================================================================\n")
 
         fps_alvo = 30
@@ -1197,7 +1266,9 @@ class SimuladorAoVivo:
             cv2.imshow(nome_janela, canvas)
 
             key = cv2.waitKey(20) & 0xFF
-            if key in (ord("q"), ord("Q"), 27):
+            if self.processar_tecla_demanda(key):
+                pass
+            elif key in (ord("q"), ord("Q"), 27):
                 break
             elif key == ord(" "):
                 self.pausado = not self.pausado
@@ -1211,8 +1282,10 @@ class SimuladorAoVivo:
             elif key in (ord("r"), ord("R")):
                 self.__init__(semente=random.randint(1, 9999))
             elif key in (ord("+"), ord("=")):
+                self.mundo.quantidade_alvo = None
                 self.mundo.taxa_fluxo = min(2.5, self.mundo.taxa_fluxo + 0.25)
             elif key in (ord("-"), ord("_")):
+                self.mundo.quantidade_alvo = None
                 self.mundo.taxa_fluxo = max(0.25, self.mundo.taxa_fluxo - 0.25)
 
             t_gasto = time.time() - t_inicio

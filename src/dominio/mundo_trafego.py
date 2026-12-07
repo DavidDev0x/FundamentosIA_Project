@@ -234,6 +234,7 @@ class MundoTrafego:
         self.veiculos = []
         self.t = 0.0
         self.taxa_fluxo = taxa_fluxo
+        self.quantidade_alvo = None
         self.demanda = dict(demanda if demanda is not None else DEMANDA_VEIC_POR_S)
         self._contador = 1
         self.veiculos_gerados = 0
@@ -285,7 +286,13 @@ class MundoTrafego:
 
     def _gerar_veiculos(self, dt):
         for familia, taxa in self.demanda.items():
-            if self.rng.random() < taxa * self.taxa_fluxo * dt:
+            if self.quantidade_alvo is not None and len(self.veiculos) >= self.quantidade_alvo:
+                return
+            if self.quantidade_alvo is not None:
+                probabilidade = 1.0
+            else:
+                probabilidade = taxa * self.taxa_fluxo * dt
+            if self.rng.random() < probabilidade:
                 candidatas = [r for r in self.rotas.values() if r.familia == familia]
                 self.tentar_inserir(self.rng.choice(candidatas))
 

@@ -11,6 +11,7 @@ from .agentes import (
     AgenteCoordenadorPreditivo,
 )
 from .mundo_trafego import MundoTrafego, Veiculo
+from .entrada_demanda import EntradaDemandaInvalida, aplicar_no_mundo, interpretar_entrada_demanda
 
 __all__ = [
     "Via",
@@ -23,5 +24,8 @@ __all__ = [
     "AgenteCoordenadorPreditivo",
     "MundoTrafego",
     "Veiculo",
+    "EntradaDemandaInvalida",
+    "aplicar_no_mundo",
+    "interpretar_entrada_demanda",
 ]
 
