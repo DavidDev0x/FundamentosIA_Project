@@ -48,7 +48,26 @@ def main():
         action="store_true",
         help="Abre automaticamente a imagem da câmera OpenCV (visao_computacional_aracaju.png)",
     )
+    parser.add_argument(
+        "--relatorio-agentes",
+        action="store_true",
+        help="Gera o CSV e o dashboard de funcionamento de cada um dos 4 agentes, sem abrir janela",
+    )
+    parser.add_argument(
+        "--segundos",
+        type=float,
+        default=8.0,
+        help="Duração da sessão usada por --relatorio-agentes (padrão: 8 segundos simulados)",
+    )
     args = parser.parse_args()
+
+    if args.relatorio_agentes:
+        print("=== RELATÓRIO INDIVIDUAL DOS 4 AGENTES ===")
+        sim = SimuladorAoVivo(semente=42)
+        caminhos = sim.gerar_relatorio_funcionamento(segundos=args.segundos, dt=0.5)
+        for agente, caminho in caminhos.items():
+            print(f"  {agente}: {caminho}")
+        return
 
     # Modo 1: Centro de Controle Interativo Ao Vivo (OpenCV)
     if args.ao_vivo:

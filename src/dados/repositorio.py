@@ -71,6 +71,21 @@ class RepositorioDados:
         df_infracoes.to_csv(caminho, index=False)
         return caminho
 
+    def salvar_relatorio_agente(self, agente_id: str, df_agente: pd.DataFrame) -> str:
+        """Grava o funcionamento de um único agente, sem misturar os demais."""
+        caminho = os.path.join(self.diretorio_base, f"relatorio_agente_{agente_id}.csv")
+        df_agente.to_csv(caminho, index=False)
+        return caminho
+
+    def ler_relatorio_agente(self, agente_id: str) -> Optional[pd.DataFrame]:
+        caminho = os.path.join(self.diretorio_base, f"relatorio_agente_{agente_id}.csv")
+        if not os.path.exists(caminho):
+            return None
+        try:
+            return pd.read_csv(caminho)
+        except Exception:
+            return None
+
 
 # Alias para retrocompatibilidade
 RepositorioLog = RepositorioDados
