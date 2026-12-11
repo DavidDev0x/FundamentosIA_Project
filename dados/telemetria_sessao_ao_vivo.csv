@@ -1,0 +1,4 @@
+tempo_s,modo_controle,grupo_verde,em_amarelo,fila_tancredo_m,fila_joao_ouro_m,ocupacao_tancredo_pct,ocupacao_joao_ouro_pct,veiculos_parados,pressao_p1_arterial,pressao_p2_transversal,veiculos_ativos,total_infracoes
+0,SMA,PRINCIPAL,0,0,0,0.0,0.0,0,0.0,0.0,0,0
+1,SMA,PRINCIPAL,0,0,0,0.0,0.0,0,0.0,0.0,3,0
+2,SMA,PRINCIPAL,0,0,0,0.0,0.0,0,1.2,0.0,4,0

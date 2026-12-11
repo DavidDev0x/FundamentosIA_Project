@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <!-- Cruzamento Central Semaforizado (Conforme OpenCV: Tancredo horizontal x João Ouro vertical) -->
+    <node id="cruzamento_tancredo_joao_ouro" x="0.0" y="0.0" type="traffic_light"/>
+
+    <!-- Extremidades Tancredo Neves (100% Horizontal no eixo Y) -->
+    <node id="tancredo_oeste" x="-200.0" y="0.0" type="priority"/>
+    <node id="tancredo_leste" x="200.0" y="0.0" type="priority"/>
+    
+    <!-- Ponto de confluência da alça livre na Tancredo SE -->
+    <node id="tancredo_merge_alca" x="40.0" y="-8.0" type="priority"/>
+
+    <!-- R. João Ouro (100% Vertical no eixo x = 0.0) -->
+    <node id="joao_ouro_inicio" x="0.0" y="-120.0" type="priority"/>
+    <node id="joao_ouro_split" x="0.0" y="-40.0" type="priority"/>
+</nodes>

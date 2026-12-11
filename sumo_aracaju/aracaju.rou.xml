@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="Carro" length="4.5" minGap="1.5" accel="2.6" decel="4.5" maxSpeed="16.67" color="0.2,0.6,1.0"/>
+    <vType id="Moto" length="2.0" minGap="1.0" accel="3.5" decel="5.0" maxSpeed="18.00" color="0.2,0.9,0.4"/>
+    <vType id="Onibus" length="12.0" minGap="2.5" accel="1.2" decel="3.5" maxSpeed="12.50" color="1.0,0.8,0.1"/>
+    <vType id="Caminhao" length="9.0" minGap="2.0" accel="1.4" decel="4.0" maxSpeed="13.00" color="0.9,0.4,0.2"/>
+
+    <!-- Definição das Rotas das Vias -->
+    <route id="rota_tancredo_se" edges="av_tancredo_se_in av_tancredo_se_mid av_tancredo_se_out"/>
+    <route id="rota_tancredo_nw" edges="av_tancredo_nw_in av_tancredo_nw_out"/>
+    <route id="rota_joao_ouro_alca" edges="r_joao_ouro_tronco r_joao_ouro_alca av_tancredo_se_out"/>
+    <route id="rota_joao_ouro_cruzamento" edges="r_joao_ouro_tronco r_joao_ouro_in av_tancredo_nw_out"/>
+
+    <!-- Início Simultâneo (begin=0) para fluxo em todas as vias -->
+    <flow id="tancredo_se_carros" type="Carro" route="rota_tancredo_se" begin="0" end="360" period="2.5"/>
+    <flow id="tancredo_nw_carros" type="Carro" route="rota_tancredo_nw" begin="0" end="360" period="3.0"/>
+    <flow id="joao_ouro_alca_livre" type="Carro" route="rota_joao_ouro_alca" begin="0" end="360" period="6.0"/>
+    <flow id="joao_ouro_semaforo_carros" type="Carro" route="rota_joao_ouro_cruzamento" begin="0" end="360" period="9.0"/>
+
+    <flow id="tancredo_se_motos" type="Moto" route="rota_tancredo_se" begin="2" end="360" period="5.0"/>
+    <flow id="tancredo_nw_motos" type="Moto" route="rota_tancredo_nw" begin="3" end="360" period="7.0"/>
+    <flow id="joao_ouro_semaforo_motos" type="Moto" route="rota_joao_ouro_cruzamento" begin="4" end="360" period="14.0"/>
+
+    <flow id="tancredo_se_onibus" type="Onibus" route="rota_tancredo_se" begin="5" end="360" period="14.0"/>
+    <flow id="tancredo_se_caminhao" type="Caminhao" route="rota_tancredo_se" begin="10" end="360" period="20.0"/>
+</routes>
